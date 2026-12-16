@@ -1,323 +1,672 @@
+
 window.CONSTITUTION_PARTS = [
- {id:1,en:"Part I – The Union and its Territory",hi:"भाग I – संघ और उसका राज्यक्षेत्र",range:"Articles 1–4"},
- {id:2,en:"Part II – Citizenship",hi:"भाग II – नागरिकता",range:"Articles 5–11"},
- {id:3,en:"Part III – Fundamental Rights",hi:"भाग III – मौलिक अधिकार",range:"Articles 12–35"},
- {id:4,en:"Part IV – Directive Principles of State Policy",hi:"भाग IV – राज्य के नीति निर्देशक तत्व",range:"Articles 36–51"},
- {id:5,en:"Part IVA – Fundamental Duties",hi:"भाग IVA – मूल कर्तव्य",range:"Article 51A"},
- {id:6,en:"Part V – The Union",hi:"भाग V – संघ",range:"Articles 52–151"},
- {id:7,en:"Part VI – The States",hi:"भाग VI – राज्य",range:"Articles 152–237"},
- {id:8,en:"Part VII – Repealed",hi:"भाग VII – निरस्त",range:"Article 238 omitted"},
- {id:9,en:"Part VIII – Union Territories",hi:"भाग VIII – संघ राज्य क्षेत्र",range:"Articles 239–242"},
- {id:10,en:"Part IX – The Panchayats",hi:"भाग IX – पंचायतें",range:"Articles 243–243O"},
- {id:11,en:"Part IXA – The Municipalities",hi:"भाग IXA – नगरपालिकाएँ",range:"Articles 243P–243ZG"},
- {id:12,en:"Part IXB – Co-operative Societies",hi:"भाग IXB – सहकारी समितियाँ",range:"Articles 243ZH–243ZT"},
- {id:13,en:"Part X – Scheduled and Tribal Areas",hi:"भाग X – अनुसूचित और जनजातीय क्षेत्र",range:"Articles 244–244A"},
- {id:14,en:"Part XI – Relations between Union and States",hi:"भाग XI – संघ और राज्यों के संबंध",range:"Articles 245–263"},
- {id:15,en:"Part XII – Finance, Property, Contracts and Suits",hi:"भाग XII – वित्त, संपत्ति, संविदाएँ और वाद",range:"Articles 264–300A"},
- {id:16,en:"Part XIII – Trade, Commerce and Intercourse",hi:"भाग XIII – व्यापार, वाणिज्य और समागम",range:"Articles 301–307"},
- {id:17,en:"Part XIV – Services under Union and States",hi:"भाग XIV – संघ और राज्यों के अधीन सेवाएँ",range:"Articles 308–323"},
- {id:18,en:"Part XIVA – Tribunals",hi:"भाग XIVA – अधिकरण",range:"Articles 323A–323B"},
- {id:19,en:"Part XV – Elections",hi:"भाग XV – निर्वाचन",range:"Articles 324–329A"},
- {id:20,en:"Part XVI – Special Provisions Relating to Certain Classes",hi:"भाग XVI – कुछ वर्गों से संबंधित विशेष उपबंध",range:"Articles 330–342A"},
- {id:21,en:"Part XVII – Official Language",hi:"भाग XVII – राजभाषा",range:"Articles 343–351"},
- {id:22,en:"Part XVIII – Emergency Provisions",hi:"भाग XVIII – आपात उपबंध",range:"Articles 352–360"},
- {id:23,en:"Part XIX – Miscellaneous",hi:"भाग XIX – विविध",range:"Articles 361–367"},
- {id:24,en:"Part XX – Amendment of the Constitution",hi:"भाग XX – संविधान का संशोधन",range:"Article 368"},
- {id:25,en:"Part XXI – Temporary, Transitional and Special Provisions",hi:"भाग XXI – अस्थायी, संक्रमणकालीन और विशेष उपबंध",range:"Articles 369–392"},
- {id:26,en:"Part XXII – Short Title, Commencement and Repeals",hi:"भाग XXII – संक्षिप्त नाम, प्रारंभ और निरसन",range:"Articles 393–395"}
+ {
+  id:1,
+  en:"PART I – THE UNION AND ITS TERRITORY",
+  hi:"भाग I – संघ और उसका राज्यक्षेत्र",
+  range:"Articles 1–4"
+ },
+ {
+  id:2,
+  en:"PART II – CITIZENSHIP",
+  hi:"भाग II – नागरिकता",
+  range:"Articles 5–11"
+ },
+ {
+  id:3,
+  en:"PART III – FUNDAMENTAL RIGHTS",
+  hi:"भाग III – मौलिक अधिकार",
+  range:"Articles 12–35"
+ }
 ];
 
 window.CONSTITUTION_ARTICLES = [
- {
-  number:"1",
-  partId:1,
-  partName:"Part I – The Union and its Territory",
-  headingEn:"Name and territory of the Union",
-  headingHi:"संघ का नाम और राज्यक्षेत्र",
-  english:`(1) India, that is Bharat, shall be a Union of States.
 
-(2) The States and the territories thereof shall be as specified in the First Schedule.
+/* ========== PART I ========== */
 
-(3) The territory of India shall comprise—
-(a) the territories of the States;
-(b) the Union territories specified in the First Schedule; and
-(c) such other territories as may be acquired.`,
-  hindi:`(1) भारत, अर्थात् इंडिया, राज्यों का संघ होगा।
+{
+ number:"1",partId:1,partName:"PART I – THE UNION AND ITS TERRITORY",
+ headingEn:"Name and territory of the Union",
+ headingHi:"संघ का नाम और राज्यक्षेत्र",
+ english:"India, that is Bharat, shall be a Union of States. The territory of India includes the territories of the States, Union territories and any territories that may be acquired.",
+ hindi:"भारत अर्थात इंडिया, राज्यों का संघ होगा। भारत के राज्यक्षेत्र में राज्यों के राज्यक्षेत्र, संघ राज्य क्षेत्र और ऐसे अन्य राज्यक्षेत्र शामिल होंगे जिन्हें भारत प्राप्त कर सकता है।"
+},
+{
+ number:"2",partId:1,partName:"PART I – THE UNION AND ITS TERRITORY",
+ headingEn:"Admission or establishment of new States",
+ headingHi:"नए राज्यों का प्रवेश या स्थापना",
+ english:"Parliament may by law admit into the Union, or establish, new States on such terms and conditions as it thinks fit.",
+ hindi:"संसद कानून द्वारा ऐसे निबंधनों और शर्तों पर नए राज्यों को संघ में प्रवेश दे सकती है या उनकी स्थापना कर सकती है।"
+},
+{
+ number:"3",partId:1,partName:"PART I – THE UNION AND ITS TERRITORY",
+ headingEn:"Formation of new States and alteration of areas, boundaries or names",
+ headingHi:"नए राज्यों का निर्माण और सीमाओं या नामों में परिवर्तन",
+ english:"Parliament may form new States and alter the area, boundaries or name of any existing State, subject to the constitutional procedure.",
+ hindi:"संसद संवैधानिक प्रक्रिया के अधीन नए राज्यों का निर्माण कर सकती है तथा किसी राज्य के क्षेत्र, सीमा या नाम में परिवर्तन कर सकती है।"
+},
+{
+ number:"4",partId:1,partName:"PART I – THE UNION AND ITS TERRITORY",
+ headingEn:"Laws made under Articles 2 and 3",
+ headingHi:"अनुच्छेद 2 और 3 के अधीन बनाए गए कानून",
+ english:"A law made under Article 2 or Article 3 may provide for amendments to the First and Fourth Schedules and supplementary, incidental and consequential matters. Such a law is not deemed a constitutional amendment under Article 368.",
+ hindi:"अनुच्छेद 2 या 3 के अधीन बनाया गया कानून पहली और चौथी अनुसूची में परिवर्तन तथा संबंधित आवश्यक प्रावधान कर सकता है। ऐसा कानून अनुच्छेद 368 के अंतर्गत संविधान संशोधन नहीं माना जाता।"
+},
 
-(2) राज्य और उनके राज्यक्षेत्र वे होंगे जो पहली अनुसूची में विनिर्दिष्ट हैं।
+/* ========== PART II ========== */
 
-(3) भारत के राज्यक्षेत्र में—
-(क) राज्यों के राज्यक्षेत्र;
-(ख) पहली अनुसूची में विनिर्दिष्ट संघ राज्यक्षेत्र; और
-(ग) ऐसे अन्य राज्यक्षेत्र जो अर्जित किए जाएँ, सम्मिलित होंगे।`
- }
-];
- 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#14213d">
-<title>Part III - Fundamental Rights</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#f3f5f9;color:#17233b;font-family:Arial,sans-serif}
-header{background:#14213d;color:white;padding:22px 15px;text-align:center}
-header h2{margin:0 0 8px}
-header p{color:#e5c477;margin:0}
-.container{max-width:760px;margin:auto;padding:15px}
-.toolbar{display:flex;gap:8px;margin-bottom:15px}
-select{padding:11px;border:1px solid #ddd;border-radius:8px;background:white;width:100%}
-.reader,.index{background:white;padding:20px;border-radius:13px;box-shadow:0 3px 12px #0000000d}
-.part{font-size:13px;color:#a47720;font-weight:bold;letter-spacing:1px}
-.number{font-size:32px;font-weight:800;color:#14213d;margin:10px 0}
-.heading{background:#fff3d6;border-left:5px solid #c99a32;padding:12px;font-weight:bold}
-.label{color:#a47720;font-weight:bold;margin-top:20px}
-.content{font-size:16px;line-height:1.8;margin-top:7px}
-.nav{display:flex;gap:10px;margin-top:20px}
-button{border:0;border-radius:8px;padding:12px;background:#14213d;color:white;cursor:pointer}
-.nav button{flex:1}
-.index{margin-top:15px}
-.index button{display:block;width:100%;text-align:left;margin-top:7px;background:#f1f3f8;color:#17233b}
-.index button.active{background:#fff0cd}
-footer{text-align:center;padding:20px;color:#777;font-size:12px}
-</style>
-</head>
-<body>
+{
+ number:"5",partId:2,partName:"PART II – CITIZENSHIP",
+ headingEn:"Citizenship at the commencement of the Constitution",
+ headingHi:"संविधान के प्रारंभ पर नागरिकता",
+ english:"At the commencement of the Constitution, a person having domicile in India and fulfilling the conditions relating to birth, parents or ordinary residence specified in this Article was a citizen of India.",
+ hindi:"संविधान लागू होने के समय भारत में अधिवास रखने वाला व्यक्ति, इस अनुच्छेद में दी गई जन्म, माता-पिता या सामान्य निवास संबंधी शर्तें पूरी करने पर भारत का नागरिक था।"
+},
+{
+ number:"6",partId:2,partName:"PART II – CITIZENSHIP",
+ headingEn:"Rights of citizenship of certain persons who migrated to India from Pakistan",
+ headingHi:"पाकिस्तान से भारत आए कुछ व्यक्तियों की नागरिकता",
+ english:"This Article deals with citizenship rights of certain persons who migrated to India from Pakistan, subject to conditions concerning their origin, migration date and registration.",
+ hindi:"यह अनुच्छेद पाकिस्तान से भारत आए कुछ व्यक्तियों की नागरिकता से संबंधित है। इसमें मूल, प्रवास की तारीख और पंजीकरण संबंधी शर्तें दी गई हैं।"
+},
+{
+ number:"7",partId:2,partName:"PART II – CITIZENSHIP",
+ headingEn:"Rights of citizenship of certain migrants to Pakistan",
+ headingHi:"पाकिस्तान प्रवास करने वाले कुछ व्यक्तियों की नागरिकता",
+ english:"A person who migrated from India to Pakistan after 1 March 1947 was generally not treated as an Indian citizen under this Article, subject to the exception for return under a permit for resettlement or permanent return.",
+ hindi:"1 मार्च 1947 के बाद भारत से पाकिस्तान गए व्यक्ति को सामान्यतः इस अनुच्छेद के तहत भारतीय नागरिक नहीं माना गया। पुनर्वास या स्थायी वापसी के परमिट पर लौटने वालों के लिए अपवाद है।"
+},
+{
+ number:"8",partId:2,partName:"PART II – CITIZENSHIP",
+ headingEn:"Rights of citizenship of certain persons of Indian origin residing outside India",
+ headingHi:"भारत के बाहर रहने वाले भारतीय मूल के कुछ व्यक्तियों की नागरिकता",
+ english:"A person of Indian origin residing outside India could become an Indian citizen through registration by an Indian diplomatic or consular representative, subject to this Article.",
+ hindi:"भारत के बाहर रहने वाला भारतीय मूल का व्यक्ति इस अनुच्छेद की शर्तों के अनुसार भारतीय राजनयिक या वाणिज्य दूतावास प्रतिनिधि द्वारा पंजीकरण से नागरिक बन सकता था।"
+},
+{
+ number:"9",partId:2,partName:"PART II – CITIZENSHIP",
+ headingEn:"Persons voluntarily acquiring citizenship of a foreign State not to be citizens",
+ headingHi:"विदेशी राज्य की नागरिकता स्वेच्छा से प्राप्त करने वाले व्यक्ति नागरिक नहीं होंगे",
+ english:"A person who voluntarily acquired the citizenship of a foreign State shall not be a citizen of India under this Part.",
+ hindi:"जो व्यक्ति स्वेच्छा से किसी विदेशी राज्य की नागरिकता प्राप्त करता है, वह इस भाग के अंतर्गत भारत का नागरिक नहीं होगा।"
+},
+{
+ number:"10",partId:2,partName:"PART II – CITIZENSHIP",
+ headingEn:"Continuance of the rights of citizenship",
+ headingHi:"नागरिकता के अधिकारों का बना रहना",
+ english:"Every person who is or is deemed to be a citizen under the foregoing provisions shall continue to be a citizen, subject to laws made by Parliament.",
+ hindi:"जो व्यक्ति पूर्ववर्ती प्रावधानों के अनुसार भारत का नागरिक है या माना जाता है, वह संसद द्वारा बनाए गए कानूनों के अधीन नागरिक बना रहेगा।"
+},
+{
+ number:"11",partId:2,partName:"PART II – CITIZENSHIP",
+ headingEn:"Parliament to regulate the right of citizenship by law",
+ headingHi:"नागरिकता के अधिकार को कानून द्वारा विनियमित करने की संसद की शक्ति",
+ english:"Parliament has power to make laws regarding acquisition and termination of citizenship and all other matters relating to citizenship.",
+ hindi:"संसद को नागरिकता प्राप्त करने, समाप्त करने तथा नागरिकता से संबंधित अन्य सभी विषयों पर कानून बनाने की शक्ति है।"
+},
 
-<header>
-<h2>THE CONSTITUTION OF INDIA</h2>
-<p>PART III – FUNDAMENTAL RIGHTS</p>
-</header>
+/* ========== PART III ========== */
 
-<div class="container">
-
-<div class="toolbar">
-<select id="language" onchange="render()">
-<option value="both">English + Hindi</option>
-<option value="en">English Only</option>
-<option value="hi">Hindi Only</option>
-</select>
-</div>
-
-<div class="reader">
-<div class="part">PART III • FUNDAMENTAL RIGHTS</div>
-<div class="number" id="number"></div>
-<div class="heading" id="heading"></div>
-
-<div id="english">
-<div class="label">ENGLISH EXPLANATION</div>
-<div class="content" id="eng"></div>
-</div>
-
-<div id="hindi">
-<div class="label">हिंदी में व्याख्या</div>
-<div class="content" id="hin"></div>
-</div>
-
-<div class="nav">
-<button onclick="move(-1)">← Previous</button>
-<button onclick="move(1)">Next →</button>
-</div>
-</div>
-
-<div class="index">
-<strong>ARTICLE INDEX (12–35)</strong>
-<div id="index"></div>
-</div>
-</div>
-
-<footer>Indian Constitution Learning App • Part III</footer>
-
-<script>
-const articles=[
 {
-n:"12",h:"Definition of State",
-e:"Article 12 defines the term State for the purpose of Part III. It includes the Government and Parliament of India, State Governments and Legislatures, and local or other authorities within the territory of India or under the control of the Government of India.",
-hi:"अनुच्छेद 12 भाग III के लिए राज्य की परिभाषा देता है। इसमें भारत सरकार और संसद, राज्य सरकारें और विधानमंडल, तथा भारत के क्षेत्र में या भारत सरकार के नियंत्रण में आने वाले स्थानीय और अन्य प्राधिकरण शामिल हैं।"
+ number:"12",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Definition of State",
+ headingHi:"राज्य की परिभाषा",
+ english:"Defines State for the purpose of Part III. It includes the Government and Parliament of India, State Governments and Legislatures, and local or other authorities within India or under the control of the Government of India.",
+ hindi:"भाग III के लिए राज्य की परिभाषा देता है। इसमें भारत सरकार, संसद, राज्य सरकारें, विधानमंडल तथा स्थानीय और अन्य प्राधिकरण शामिल हैं।"
 },
 {
-n:"13",h:"Laws inconsistent with Fundamental Rights",
-e:"Article 13 provides that laws inconsistent with or in derogation of Fundamental Rights shall be void to the extent of such inconsistency. It supports judicial review.",
-hi:"अनुच्छेद 13 के अनुसार मौलिक अधिकारों के विरुद्ध कानून उस सीमा तक शून्य होंगे जिस सीमा तक वे अधिकारों से असंगत हैं। यह न्यायिक समीक्षा का आधार है।"
+ number:"13",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Laws inconsistent with Fundamental Rights",
+ headingHi:"मौलिक अधिकारों से असंगत कानून",
+ english:"Laws inconsistent with Fundamental Rights are void to the extent of their inconsistency. This Article supports judicial review.",
+ hindi:"मौलिक अधिकारों से असंगत कानून उस सीमा तक शून्य होंगे जिस सीमा तक वे असंगत हैं। यह न्यायिक समीक्षा का आधार है।"
 },
 {
-n:"14",h:"Equality before law",
-e:"The State shall not deny to any person equality before the law or the equal protection of the laws within the territory of India.",
-hi:"राज्य भारत के क्षेत्र में किसी भी व्यक्ति को कानून के समक्ष समानता या कानूनों के समान संरक्षण से वंचित नहीं करेगा।"
+ number:"14",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Equality before law",
+ headingHi:"कानून के समक्ष समानता",
+ english:"The State shall not deny to any person equality before the law or equal protection of the laws within India.",
+ hindi:"राज्य भारत के क्षेत्र में किसी भी व्यक्ति को कानून के समक्ष समानता या कानूनों के समान संरक्षण से वंचित नहीं करेगा।"
 },
 {
-n:"15",h:"Prohibition of discrimination",
-e:"The State shall not discriminate against any citizen on grounds only of religion, race, caste, sex or place of birth. The Constitution permits certain special provisions for disadvantaged groups and other specified categories.",
-hi:"राज्य किसी नागरिक के साथ केवल धर्म, मूलवंश, जाति, लिंग या जन्मस्थान के आधार पर भेदभाव नहीं करेगा। संविधान कुछ वंचित वर्गों और अन्य निर्धारित श्रेणियों के लिए विशेष प्रावधानों की अनुमति देता है।"
+ number:"15",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Prohibition of discrimination",
+ headingHi:"भेदभाव का निषेध",
+ english:"The State shall not discriminate against any citizen only on grounds of religion, race, caste, sex or place of birth. The Constitution permits specified special provisions.",
+ hindi:"राज्य किसी नागरिक के साथ केवल धर्म, मूलवंश, जाति, लिंग या जन्मस्थान के आधार पर भेदभाव नहीं करेगा। संविधान कुछ विशेष प्रावधानों की अनुमति देता है।"
 },
 {
-n:"16",h:"Equality of opportunity in public employment",
-e:"There shall be equality of opportunity for all citizens in matters relating to employment or appointment to any office under the State, subject to constitutional provisions.",
-hi:"राज्य के अधीन रोजगार या किसी पद पर नियुक्ति के मामलों में सभी नागरिकों को समान अवसर प्राप्त होंगे, संविधान में दिए गए प्रावधानों के अधीन।"
+ number:"16",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Equality of opportunity in public employment",
+ headingHi:"लोक नियोजन में अवसर की समानता",
+ english:"There shall be equality of opportunity for all citizens in matters relating to employment or appointment to any office under the State, subject to constitutional provisions.",
+ hindi:"राज्य के अधीन रोजगार या किसी पद पर नियुक्ति के मामलों में सभी नागरिकों को समान अवसर प्राप्त होंगे।"
 },
 {
-n:"17",h:"Abolition of Untouchability",
-e:"Untouchability is abolished and its practice in any form is forbidden. Enforcement of any disability arising out of untouchability is an offence punishable by law.",
-hi:"अस्पृश्यता को समाप्त किया गया है और इसका किसी भी रूप में पालन निषिद्ध है। इससे उत्पन्न किसी भी प्रकार की असमर्थता लागू करना कानून के अनुसार दंडनीय अपराध है।"
+ number:"17",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Abolition of Untouchability",
+ headingHi:"अस्पृश्यता का अंत",
+ english:"Untouchability is abolished and its practice in any form is forbidden. Enforcement of any disability arising out of untouchability is punishable by law.",
+ hindi:"अस्पृश्यता को समाप्त किया गया है और इसका किसी भी रूप में पालन निषिद्ध है। इससे उत्पन्न असमर्थता लागू करना कानून के अनुसार दंडनीय है।"
 },
 {
-n:"18",h:"Abolition of titles",
-e:"The State shall not confer titles except military or academic distinctions. Citizens are restricted from accepting titles from foreign States, subject to constitutional provisions.",
-hi:"राज्य सैन्य या शैक्षणिक उपाधियों को छोड़कर अन्य उपाधियाँ प्रदान नहीं करेगा। नागरिकों द्वारा विदेशी राज्यों से उपाधियाँ स्वीकार करने पर भी संवैधानिक प्रतिबंध हैं।"
+ number:"18",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Abolition of titles",
+ headingHi:"उपाधियों का अंत",
+ english:"The State shall not confer titles except military or academic distinctions. The Article also regulates acceptance of foreign titles.",
+ hindi:"राज्य सैन्य या शैक्षणिक विशिष्टताओं को छोड़कर उपाधियाँ प्रदान नहीं करेगा। यह विदेशी उपाधियों को स्वीकार करने पर भी प्रतिबंध लगाता है।"
 },
 {
-n:"19",h:"Protection of certain rights regarding freedom",
-e:"Article 19 guarantees specified freedoms to citizens, including speech and expression, peaceful assembly, association, movement, residence and profession or occupation. These freedoms are subject to reasonable restrictions under the Constitution.",
-hi:"अनुच्छेद 19 नागरिकों को भाषण और अभिव्यक्ति, शांतिपूर्ण सभा, संगठन, आवागमन, निवास और व्यवसाय की स्वतंत्रता देता है। इन स्वतंत्रताओं पर संविधान के अनुसार उचित प्रतिबंध लगाए जा सकते हैं।"
+ number:"19",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Protection of certain rights regarding freedom",
+ headingHi:"स्वतंत्रता संबंधी कुछ अधिकारों का संरक्षण",
+ english:"Guarantees citizens specified freedoms including speech and expression, peaceful assembly, association, movement, residence and profession, subject to reasonable restrictions.",
+ hindi:"नागरिकों को भाषण और अभिव्यक्ति, शांतिपूर्ण सभा, संगठन, आवागमन, निवास और व्यवसाय की स्वतंत्रता देता है। इन पर उचित प्रतिबंध लगाए जा सकते हैं।"
 },
 {
-n:"20",h:"Protection in respect of conviction for offences",
-e:"Article 20 protects persons accused or convicted of offences against retrospective criminal punishment, double jeopardy and compelled self-incrimination.",
-hi:"अनुच्छेद 20 अपराध के आरोपी या दोषसिद्ध व्यक्तियों को पूर्वव्यापी दंड, एक ही अपराध के लिए दोबारा अभियोजन या दंड, तथा स्वयं के विरुद्ध गवाही देने के लिए मजबूर किए जाने से सुरक्षा देता है।"
+ number:"20",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Protection in respect of conviction for offences",
+ headingHi:"अपराधों के लिए दोषसिद्धि के संबंध में संरक्षण",
+ english:"Protects against retrospective criminal punishment, double jeopardy and compelled self-incrimination.",
+ hindi:"पूर्वव्यापी आपराधिक दंड, एक ही अपराध के लिए दोबारा अभियोजन या दंड तथा स्वयं के विरुद्ध गवाही देने के लिए मजबूर किए जाने से सुरक्षा देता है।"
 },
 {
-n:"21",h:"Protection of life and personal liberty",
-e:"No person shall be deprived of life or personal liberty except according to procedure established by law. Judicial interpretation has given this Article a broad meaning.",
-hi:"किसी भी व्यक्ति को उसके जीवन या व्यक्तिगत स्वतंत्रता से कानून द्वारा स्थापित प्रक्रिया के अनुसार ही वंचित किया जा सकता है। न्यायपालिका ने इस अनुच्छेद का व्यापक अर्थ समझाया है।"
+ number:"21",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Protection of life and personal liberty",
+ headingHi:"प्राण और दैहिक स्वतंत्रता का संरक्षण",
+ english:"No person shall be deprived of life or personal liberty except according to procedure established by law.",
+ hindi:"किसी व्यक्ति को उसके जीवन या व्यक्तिगत स्वतंत्रता से कानून द्वारा स्थापित प्रक्रिया के अनुसार ही वंचित किया जा सकता है।"
 },
 {
-n:"21A",h:"Right to education",
-e:"The State shall provide free and compulsory education to all children of the age of six to fourteen years in such manner as the State may determine by law.",
-hi:"राज्य 6 से 14 वर्ष तक के सभी बच्चों को कानून द्वारा निर्धारित तरीके से निःशुल्क और अनिवार्य शिक्षा प्रदान करेगा।"
+ number:"21A",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Right to education",
+ headingHi:"शिक्षा का अधिकार",
+ english:"The State shall provide free and compulsory education to all children aged six to fourteen years in the manner determined by law.",
+ hindi:"राज्य 6 से 14 वर्ष तक के सभी बच्चों को कानून द्वारा निर्धारित तरीके से निःशुल्क और अनिवार्य शिक्षा प्रदान करेगा।"
 },
 {
-n:"22",h:"Protection against arrest and detention",
-e:"Article 22 provides safeguards regarding arrest and detention, including the right to be informed of grounds of arrest, consult and be defended by a lawyer, and be produced before a magistrate within 24 hours, subject to constitutional exceptions.",
-hi:"अनुच्छेद 22 गिरफ्तारी और निरोध के संबंध में सुरक्षा देता है। इसमें गिरफ्तारी के कारण जानने, वकील से परामर्श लेने और 24 घंटे के भीतर मजिस्ट्रेट के सामने पेश किए जाने का अधिकार शामिल है। कुछ संवैधानिक अपवाद लागू होते हैं।"
+ number:"22",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Protection against arrest and detention",
+ headingHi:"गिरफ्तारी और निरोध से संरक्षण",
+ english:"Provides safeguards regarding arrest and detention, including information about grounds of arrest, legal assistance and production before a magistrate within 24 hours, subject to constitutional exceptions.",
+ hindi:"गिरफ्तारी और निरोध के संबंध में सुरक्षा देता है। इसमें गिरफ्तारी के कारण जानने, वकील की सहायता लेने और संवैधानिक अपवादों के अधीन 24 घंटे के भीतर मजिस्ट्रेट के सामने पेश किए जाने का अधिकार शामिल है।"
 },
 {
-n:"23",h:"Prohibition of traffic in human beings and forced labour",
-e:"Traffic in human beings, begar and other similar forms of forced labour are prohibited. Violation is punishable according to law.",
-hi:"मानव तस्करी, बेगार और इसी प्रकार के जबरन श्रम पर प्रतिबंध है। इसका उल्लंघन कानून के अनुसार दंडनीय है।"
+ number:"23",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Prohibition of traffic in human beings and forced labour",
+ headingHi:"मानव तस्करी और बलात् श्रम का प्रतिषेध",
+ english:"Prohibits human trafficking, begar and other similar forms of forced labour.",
+ hindi:"मानव तस्करी, बेगार और अन्य प्रकार के जबरन श्रम पर प्रतिबंध लगाता है।"
 },
 {
-n:"24",h:"Prohibition of employment of children in factories",
-e:"No child below the age of fourteen years shall be employed to work in any factory or mine or engaged in any other hazardous employment.",
-hi:"14 वर्ष से कम आयु के किसी बच्चे को कारखाने या खदान में काम पर नहीं लगाया जाएगा और न ही किसी अन्य खतरनाक रोजगार में लगाया जाएगा।"
+ number:"24",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Prohibition of employment of children in factories",
+ headingHi:"कारखानों में बालकों के नियोजन का प्रतिषेध",
+ english:"No child below fourteen years shall be employed in any factory or mine or engaged in any other hazardous employment.",
+ hindi:"14 वर्ष से कम आयु के किसी बच्चे को कारखाने, खदान या किसी अन्य खतरनाक रोजगार में नहीं लगाया जाएगा।"
 },
 {
-n:"25",h:"Freedom of conscience and religion",
-e:"All persons are equally entitled to freedom of conscience and the right freely to profess, practise and propagate religion, subject to public order, morality, health and other constitutional provisions.",
-hi:"सभी व्यक्तियों को अंतःकरण की स्वतंत्रता तथा धर्म को मानने, आचरण करने और प्रचार करने का समान अधिकार है। यह सार्वजनिक व्यवस्था, नैतिकता, स्वास्थ्य और अन्य संवैधानिक प्रावधानों के अधीन है।"
+ number:"25",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Freedom of conscience and free profession, practice and propagation of religion",
+ headingHi:"अंतःकरण की स्वतंत्रता और धर्म की स्वतंत्र अभिव्यक्ति",
+ english:"All persons are equally entitled to freedom of conscience and the right freely to profess, practise and propagate religion, subject to public order, morality, health and other constitutional provisions.",
+ hindi:"सभी व्यक्तियों को अंतःकरण की स्वतंत्रता तथा धर्म को मानने, आचरण करने और प्रचार करने का समान अधिकार है। यह सार्वजनिक व्यवस्था, नैतिकता और स्वास्थ्य के अधीन है।"
 },
 {
-n:"26",h:"Freedom to manage religious affairs",
-e:"Every religious denomination or section thereof has the right to establish and maintain institutions for religious and charitable purposes and manage its own affairs in matters of religion, subject to constitutional restrictions.",
-hi:"प्रत्येक धार्मिक संप्रदाय को धार्मिक और धर्मार्थ संस्थाएँ स्थापित करने तथा धार्मिक मामलों का प्रबंधन करने का अधिकार है। यह संवैधानिक प्रतिबंधों के अधीन है।"
+ number:"26",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Freedom to manage religious affairs",
+ headingHi:"धार्मिक कार्यों के प्रबंध की स्वतंत्रता",
+ english:"Every religious denomination has the right to establish and maintain institutions for religious and charitable purposes and manage its own affairs in matters of religion, subject to constitutional restrictions.",
+ hindi:"प्रत्येक धार्मिक संप्रदाय को धार्मिक और धर्मार्थ संस्थाएँ स्थापित करने तथा अपने धार्मिक मामलों का प्रबंधन करने का अधिकार है।"
 },
 {
-n:"27",h:"Freedom from payment of taxes for promotion of religion",
-e:"No person shall be compelled to pay taxes specifically appropriated for the promotion or maintenance of any particular religion or religious denomination.",
-hi:"किसी व्यक्ति को किसी विशेष धर्म या धार्मिक संप्रदाय के प्रचार या रखरखाव के लिए विशेष रूप से निर्धारित कर देने के लिए बाध्य नहीं किया जाएगा।"
+ number:"27",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Freedom as to payment of taxes for promotion of any particular religion",
+ headingHi:"किसी विशेष धर्म की अभिवृद्धि के लिए करों के भुगतान की स्वतंत्रता",
+ english:"No person shall be compelled to pay taxes specifically appropriated for the promotion or maintenance of any particular religion or religious denomination.",
+ hindi:"किसी व्यक्ति को किसी विशेष धर्म या धार्मिक संप्रदाय के प्रचार या रखरखाव के लिए विशेष रूप से निर्धारित कर देने के लिए बाध्य नहीं किया जाएगा।"
 },
 {
-n:"28",h:"Freedom as to attendance at religious instruction",
-e:"Article 28 deals with religious instruction in educational institutions. It restricts religious instruction in wholly State-funded institutions, subject to specified exceptions, and protects consent in certain institutions receiving State recognition or aid.",
-hi:"अनुच्छेद 28 शैक्षणिक संस्थानों में धार्मिक शिक्षा से संबंधित है। यह पूरी तरह राज्य द्वारा संचालित और वित्तपोषित संस्थानों में धार्मिक शिक्षा पर रोक लगाता है, कुछ अपवादों के अधीन। कुछ अन्य संस्थानों में सहमति की सुरक्षा देता है।"
+ number:"28",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Freedom as to attendance at religious instruction or religious worship in certain educational institutions",
+ headingHi:"कुछ शिक्षण संस्थाओं में धार्मिक शिक्षा या उपासना में उपस्थित होने की स्वतंत्रता",
+ english:"Regulates religious instruction and worship in educational institutions, including institutions wholly maintained by the State, subject to specified exceptions and consent requirements.",
+ hindi:"शैक्षणिक संस्थानों में धार्मिक शिक्षा और उपासना के संबंध में प्रावधान करता है। इसमें राज्य द्वारा संचालित संस्थानों के लिए निर्धारित नियम और कुछ अपवाद शामिल हैं।"
 },
 {
-n:"29",h:"Protection of interests of minorities",
-e:"Any section of citizens having a distinct language, script or culture has the right to conserve the same. No citizen shall be denied admission into State-maintained or State-aided educational institutions on specified grounds only.",
-hi:"विशिष्ट भाषा, लिपि या संस्कृति रखने वाले नागरिकों के किसी भी वर्ग को उसे सुरक्षित रखने का अधिकार है। किसी नागरिक को केवल निर्धारित आधारों पर राज्य द्वारा संचालित या सहायता प्राप्त शिक्षण संस्थान में प्रवेश से वंचित नहीं किया जाएगा।"
+ number:"29",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Protection of interests of minorities",
+ headingHi:"अल्पसंख्यक वर्गों के हितों का संरक्षण",
+ english:"Any section of citizens having a distinct language, script or culture has the right to conserve it. It also protects against specified discrimination in admission to educational institutions.",
+ hindi:"विशिष्ट भाषा, लिपि या संस्कृति रखने वाले नागरिकों के किसी भी वर्ग को उसे सुरक्षित रखने का अधिकार है। यह शिक्षण संस्थानों में प्रवेश के संबंध में निर्धारित भेदभाव से भी सुरक्षा देता है।"
 },
 {
-n:"30",h:"Right of minorities to establish educational institutions",
-e:"All minorities, whether based on religion or language, have the right to establish and administer educational institutions of their choice, subject to constitutional provisions.",
-hi:"धर्म या भाषा पर आधारित सभी अल्पसंख्यकों को अपनी पसंद के शैक्षणिक संस्थान स्थापित करने और उनका प्रशासन करने का अधिकार है।"
+ number:"30",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Right of minorities to establish and administer educational institutions",
+ headingHi:"शिक्षण संस्थाओं की स्थापना और प्रशासन करने का अल्पसंख्यक वर्गों का अधिकार",
+ english:"All minorities, whether based on religion or language, have the right to establish and administer educational institutions of their choice.",
+ hindi:"धर्म या भाषा पर आधारित सभी अल्पसंख्यकों को अपनी पसंद के शैक्षणिक संस्थान स्थापित करने और उनका प्रशासन करने का अधिकार है।"
 },
 {
-n:"31",h:"Right to property (Repealed)",
-e:"Article 31, which previously protected the right to property as a Fundamental Right, was repealed by the 44th Constitutional Amendment Act, 1978. The right to property is now protected under Article 300A.",
-hi:"अनुच्छेद 31 पहले संपत्ति के अधिकार को मौलिक अधिकार के रूप में सुरक्षित करता था। 44वें संविधान संशोधन अधिनियम, 1978 द्वारा इसे हटा दिया गया। अब संपत्ति का अधिकार अनुच्छेद 300A के तहत संवैधानिक अधिकार है।"
+ number:"31",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Compulsory acquisition of property (Repealed)",
+ headingHi:"संपत्ति का अनिवार्य अर्जन (निरस्त)",
+ english:"This Article was repealed by the 44th Constitutional Amendment Act, 1978. The right to property is now protected under Article 300A.",
+ hindi:"इस अनुच्छेद को 44वें संविधान संशोधन अधिनियम, 1978 द्वारा निरस्त कर दिया गया। संपत्ति का अधिकार अब अनुच्छेद 300A के अंतर्गत है।"
 },
 {
-n:"31A",h:"Saving of laws providing for acquisition of estates",
-e:"Article 31A protects certain categories of laws, particularly those relating to acquisition of estates and related reforms, from being invalidated on specified Fundamental Rights grounds, subject to constitutional conditions.",
-hi:"अनुच्छेद 31A भूमि सुधार और संपत्ति अधिग्रहण से संबंधित कुछ कानूनों को निर्धारित मौलिक अधिकारों के आधार पर अमान्य होने से सुरक्षा देता है, संवैधानिक शर्तों के अधीन।"
+ number:"31A",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Saving of laws providing for acquisition of estates, etc.",
+ headingHi:"संपदाओं के अर्जन आदि के लिए उपबंध करने वाले कानूनों का संरक्षण",
+ english:"Protects specified categories of laws relating to acquisition of estates and certain land reforms, subject to constitutional conditions.",
+ hindi:"भूमि सुधार और संपत्ति अधिग्रहण से संबंधित कुछ निर्धारित कानूनों को संवैधानिक शर्तों के अधीन संरक्षण देता है।"
 },
 {
-n:"31B",h:"Validation of certain Acts and Regulations",
-e:"Article 31B protects Acts and Regulations placed in the Ninth Schedule, subject to the constitutional principles laid down by the Supreme Court, including the basic structure doctrine.",
-hi:"अनुच्छेद 31B नौवीं अनुसूची में रखे गए अधिनियमों और विनियमों को सुरक्षा देता है। यह सुरक्षा सर्वोच्च न्यायालय द्वारा निर्धारित संवैधानिक सिद्धांतों, जिसमें मूल संरचना सिद्धांत भी शामिल है, के अधीन है।"
+ number:"31B",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Validation of certain Acts and Regulations",
+ headingHi:"कुछ अधिनियमों और विनियमों का विधिमान्यकरण",
+ english:"Provides protection to laws placed in the Ninth Schedule, subject to constitutional principles including the basic structure doctrine and judicial review.",
+ hindi:"नौवीं अनुसूची में रखे गए कानूनों को मूल संरचना सिद्धांत और न्यायिक समीक्षा सहित संवैधानिक सिद्धांतों के अधीन संरक्षण देता है।"
 },
 {
-n:"31C",h:"Saving of laws giving effect to certain Directive Principles",
-e:"Article 31C provides protection to laws giving effect to Article 39(b) and 39(c) against challenges under Articles 14 and 19, subject to constitutional interpretation by the Supreme Court.",
-hi:"अनुच्छेद 31C अनुच्छेद 39(b) और 39(c) को लागू करने वाले कानूनों को अनुच्छेद 14 और 19 के आधार पर चुनौती से सुरक्षा देता है। यह सर्वोच्च न्यायालय की संवैधानिक व्याख्या के अधीन है।"
+ number:"31C",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Saving of laws giving effect to certain Directive Principles",
+ headingHi:"कुछ नीति-निर्देशक तत्वों को लागू करने वाले कानूनों का संरक्षण",
+ english:"Protects qualifying laws implementing Article 39(b) and Article 39(c) against challenges under Articles 14 and 19, as interpreted by the Supreme Court.",
+ hindi:"अनुच्छेद 39(b) और 39(c) को लागू करने वाले निर्धारित कानूनों को अनुच्छेद 14 और 19 के आधार पर चुनौती से संरक्षण देता है।"
 },
 {
-n:"31D",h:"Anti-national activities (Omitted)",
-e:"Article 31D, which dealt with laws relating to anti-national activities, was omitted by the 43rd Constitutional Amendment Act, 1977.",
-hi:"अनुच्छेद 31D राष्ट्र-विरोधी गतिविधियों से संबंधित कानूनों के बारे में था। इसे 43वें संविधान संशोधन अधिनियम, 1977 द्वारा हटा दिया गया।"
+ number:"31D",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Anti-national activities (Omitted)",
+ headingHi:"राष्ट्र-विरोधी गतिविधियाँ (लोप किया गया)",
+ english:"This Article was omitted by the 43rd Constitutional Amendment Act, 1977.",
+ hindi:"इस अनुच्छेद को 43वें संविधान संशोधन अधिनियम, 1977 द्वारा लोप कर दिया गया।"
 },
 {
-n:"32",h:"Remedies for enforcement of Fundamental Rights",
-e:"Article 32 guarantees the right to move the Supreme Court for enforcement of Fundamental Rights. The Supreme Court may issue writs such as Habeas Corpus, Mandamus, Prohibition, Certiorari and Quo Warranto.",
-hi:"अनुच्छेद 32 मौलिक अधिकारों को लागू कराने के लिए सर्वोच्च न्यायालय जाने का अधिकार देता है। सर्वोच्च न्यायालय बंदी प्रत्यक्षीकरण, परमादेश, प्रतिषेध, उत्प्रेषण और अधिकार-पृच्छा जैसी रिट जारी कर सकता है।"
+ number:"32",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Remedies for enforcement of rights conferred by this Part",
+ headingHi:"इस भाग द्वारा प्रदत्त अधिकारों को प्रवर्तित कराने के लिए उपचार",
+ english:"Guarantees the right to move the Supreme Court for enforcement of Fundamental Rights. The Court may issue Habeas Corpus, Mandamus, Prohibition, Certiorari and Quo Warranto.",
+ hindi:"मौलिक अधिकारों को लागू कराने के लिए सर्वोच्च न्यायालय जाने का अधिकार देता है। न्यायालय बंदी प्रत्यक्षीकरण, परमादेश, प्रतिषेध, उत्प्रेषण और अधिकार-पृच्छा जैसी रिट जारी कर सकता है।"
 },
 {
-n:"32A",h:"Constitutional validity of State laws (Omitted)",
-e:"Article 32A restricted the Supreme Court from considering the constitutional validity of State laws in proceedings under Article 32. It was omitted by the 43rd Amendment Act, 1977.",
-hi:"अनुच्छेद 32A अनुच्छेद 32 की कार्यवाही में राज्य कानूनों की संवैधानिक वैधता पर विचार करने पर प्रतिबंध लगाता था। इसे 43वें संशोधन अधिनियम, 1977 द्वारा हटा दिया गया।"
+ number:"32A",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Constitutional validity of State laws (Omitted)",
+ headingHi:"राज्य के कानूनों की संवैधानिक वैधता (लोप किया गया)",
+ english:"This Article was inserted by the 42nd Amendment and omitted by the 43rd Constitutional Amendment Act, 1977.",
+ hindi:"यह अनुच्छेद 42वें संशोधन द्वारा जोड़ा गया था और 43वें संविधान संशोधन अधिनियम, 1977 द्वारा हटा दिया गया।"
 },
 {
-n:"33",h:"Power of Parliament to modify rights in their application to Forces",
-e:"Parliament may by law determine the extent to which Fundamental Rights may be restricted or modified for members of the Armed Forces, forces charged with maintaining public order and certain related services.",
-hi:"संसद कानून द्वारा सशस्त्र बलों, सार्वजनिक व्यवस्था बनाए रखने वाले बलों और कुछ संबंधित सेवाओं के सदस्यों पर मौलिक अधिकारों के लागू होने की सीमा को प्रतिबंधित या संशोधित कर सकती है।"
+ number:"33",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Power of Parliament to modify rights in their application to Forces",
+ headingHi:"सेनाओं आदि पर मौलिक अधिकारों के लागू होने में परिवर्तन करने की संसद की शक्ति",
+ english:"Parliament may by law determine the extent to which Fundamental Rights may be restricted or modified for members of the Armed Forces and certain other services.",
+ hindi:"संसद कानून द्वारा सशस्त्र बलों और कुछ अन्य सेवाओं के सदस्यों पर मौलिक अधिकारों के लागू होने की सीमा को प्रतिबंधित या संशोधित कर सकती है।"
 },
 {
-n:"34",h:"Restriction on rights while martial law is in force",
-e:"Parliament may by law indemnify persons for acts done in connection with the maintenance or restoration of order in an area where martial law was in force, subject to the Article.",
-hi:"अनुच्छेद 34 के तहत संसद उस क्षेत्र में व्यवस्था बनाए रखने या बहाल करने के लिए किए गए कार्यों के संबंध में व्यक्तियों को कानूनी संरक्षण दे सकती है जहाँ मार्शल लॉ लागू था।"
+ number:"34",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Restriction on rights while martial law is in force in any area",
+ headingHi:"किसी क्षेत्र में सेना विधि लागू होने पर अधिकारों पर निर्बंधन",
+ english:"Deals with Parliament's power to indemnify persons for acts done in connection with maintaining or restoring order in areas where martial law was in force.",
+ hindi:"मार्शल लॉ लागू रहने वाले क्षेत्रों में व्यवस्था बनाए रखने या बहाल करने के लिए किए गए कार्यों के संबंध में संसद की कानूनी संरक्षण देने की शक्ति से संबंधित है।"
 },
 {
-n:"35",h:"Legislation to give effect to provisions of this Part",
-e:"Article 35 gives Parliament exclusive power to make laws on certain matters specified in Part III, including prescribed punishments and other matters requiring parliamentary legislation.",
-hi:"अनुच्छेद 35 भाग III के कुछ विषयों पर कानून बनाने की विशेष शक्ति संसद को देता है। इसमें निर्धारित दंड और अन्य ऐसे विषय शामिल हैं जिनके लिए संसदीय कानून आवश्यक है।"
+ number:"35",partId:3,partName:"PART III – FUNDAMENTAL RIGHTS",
+ headingEn:"Legislation to give effect to the provisions of this Part",
+ headingHi:"इस भाग के उपबंधों को प्रभावी करने के लिए विधान",
+ english:"Gives Parliament exclusive power to make laws on specified matters under Part III, as provided in this Article.",
+ hindi:"इस अनुच्छेद में दिए गए भाग III के कुछ निर्धारित विषयों पर कानून बनाने की विशेष शक्ति संसद को देता है।"
 }
-];
 
-let current=0;
+/* ========== PART IV ========== */
 
-function render(){
- const a=articles[current];
- const lang=document.getElementById("language").value;
- document.getElementById("number").textContent="Article "+a.n;
- document.getElementById("heading").textContent=a.h;
- document.getElementById("eng").textContent=a.e;
- document.getElementById("hin").textContent=a.hi;
- document.getElementById("english").style.display=lang==="hi"?"none":"block";
- document.getElementById("hindi").style.display=lang==="en"?"none":"block";
- document.querySelectorAll(".index button").forEach((b,i)=>{
- b.classList.toggle("active",i===current);
- });
+window.CONSTITUTION_PARTS.push({
+ id:4,
+ en:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ hi:"भाग IV – राज्य की नीति के निदेशक तत्व",
+ range:"Articles 36–51"
+});
+
+window.CONSTITUTION_ARTICLES.push(
+
+{
+ number:"36",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"Definition",
+ headingHi:"परिभाषा",
+ english:"In this Part, unless the context otherwise requires, the State has the same meaning as in Part III.",
+ hindi:"इस भाग में, जब तक संदर्भ से अन्यथा अपेक्षित न हो, राज्य का वही अर्थ होगा जो भाग III में दिया गया है।"
+},
+{
+ number:"37",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"Application of the principles contained in this Part",
+ headingHi:"इस भाग में दिए गए सिद्धांतों का लागू होना",
+ english:"The provisions of this Part are not enforceable by any court, but the principles are fundamental in the governance of the country and it is the duty of the State to apply them in making laws.",
+ hindi:"इस भाग के प्रावधानों को किसी न्यायालय द्वारा लागू नहीं कराया जा सकता, लेकिन ये देश के शासन में मौलिक हैं और कानून बनाते समय इन्हें लागू करना राज्य का कर्तव्य है।"
+},
+{
+ number:"38",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"State to secure a social order for the promotion of welfare of the people",
+ headingHi:"जनकल्याण के लिए सामाजिक व्यवस्था स्थापित करना",
+ english:"The State shall strive to promote the welfare of the people by securing a social order informed by justice, social, economic and political.",
+ hindi:"राज्य सामाजिक, आर्थिक और राजनीतिक न्याय पर आधारित सामाजिक व्यवस्था स्थापित करके लोगों के कल्याण को बढ़ावा देने का प्रयास करेगा।"
+},
+{
+ number:"39",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"Certain principles of policy to be followed by the State",
+ headingHi:"राज्य द्वारा अनुसरण किए जाने वाले कुछ नीति सिद्धांत",
+ english:"The State shall direct its policy towards adequate means of livelihood, distribution of material resources for the common good, prevention of concentration of wealth, equal pay for equal work, protection of workers and children.",
+ hindi:"राज्य अपनी नीति को पर्याप्त आजीविका, संसाधनों का जनहित में वितरण, धन के केंद्रीकरण को रोकने, समान कार्य के लिए समान वेतन तथा श्रमिकों और बच्चों की सुरक्षा की दिशा में निर्देशित करेगा।"
+},
+{
+ number:"39A",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"Equal justice and free legal aid",
+ headingHi:"समान न्याय और निःशुल्क विधिक सहायता",
+ english:"The State shall ensure that the operation of the legal system promotes justice on the basis of equal opportunity and shall provide free legal aid by suitable legislation or schemes.",
+ hindi:"राज्य यह सुनिश्चित करेगा कि कानूनी व्यवस्था समान अवसर के आधार पर न्याय को बढ़ावा दे तथा उचित कानूनों या योजनाओं के माध्यम से निःशुल्क कानूनी सहायता प्रदान करे।"
+},
+{
+ number:"40",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"Organisation of village panchayats",
+ headingHi:"ग्राम पंचायतों का संगठन",
+ english:"The State shall take steps to organise village panchayats and endow them with powers and authority necessary to function as units of self-government.",
+ hindi:"राज्य ग्राम पंचायतों का संगठन करने तथा उन्हें स्वशासन की इकाइयों के रूप में कार्य करने के लिए आवश्यक शक्तियाँ प्रदान करने के कदम उठाएगा।"
+},
+{
+ number:"41",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"Right to work, education and public assistance in certain cases",
+ headingHi:"कुछ परिस्थितियों में काम, शिक्षा और सार्वजनिक सहायता का अधिकार",
+ english:"The State shall, within its economic capacity and development, make effective provision for securing the right to work, education and public assistance in cases of unemployment, old age, sickness, disablement and undeserved want.",
+ hindi:"राज्य अपनी आर्थिक क्षमता और विकास की सीमा में बेरोजगारी, वृद्धावस्था, बीमारी, विकलांगता और अभाव की स्थिति में काम, शिक्षा तथा सार्वजनिक सहायता के लिए प्रभावी प्रावधान करेगा।"
+},
+{
+ number:"42",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"Provision for just and humane conditions of work and maternity relief",
+ headingHi:"काम की न्यायसंगत और मानवीय दशाएँ तथा प्रसूति सहायता",
+ english:"The State shall make provision for securing just and humane conditions of work and for maternity relief.",
+ hindi:"राज्य काम की न्यायसंगत और मानवीय दशाएँ तथा प्रसूति सहायता सुनिश्चित करने के लिए प्रावधान करेगा।"
+},
+{
+ number:"43",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"Living wage, etc., for workers",
+ headingHi:"श्रमिकों के लिए निर्वाह मजदूरी आदि",
+ english:"The State shall endeavour to secure a living wage, decent standard of life, leisure and social and cultural opportunities for workers.",
+ hindi:"राज्य श्रमिकों के लिए निर्वाह मजदूरी, अच्छा जीवन स्तर, अवकाश तथा सामाजिक और सांस्कृतिक अवसर सुनिश्चित करने का प्रयास करेगा।"
+},
+{
+ number:"43A",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"Participation of workers in management of industries",
+ headingHi:"उद्योगों के प्रबंधन में श्रमिकों की भागीदारी",
+ english:"The State shall take steps to secure the participation of workers in the management of undertakings, establishments or other organisations engaged in any industry.",
+ hindi:"राज्य उद्योगों से जुड़े उपक्रमों, प्रतिष्ठानों या अन्य संगठनों के प्रबंधन में श्रमिकों की भागीदारी सुनिश्चित करने के कदम उठाएगा।"
+},
+{
+ number:"43B",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"Promotion of co-operative societies",
+ headingHi:"सहकारी समितियों को बढ़ावा देना",
+ english:"The State shall endeavour to promote voluntary formation, autonomous functioning, democratic control and professional management of co-operative societies.",
+ hindi:"राज्य सहकारी समितियों के स्वैच्छिक गठन, स्वायत्त कार्यप्रणाली, लोकतांत्रिक नियंत्रण और व्यावसायिक प्रबंधन को बढ़ावा देने का प्रयास करेगा।"
+},
+{
+ number:"44",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"Uniform civil code for the citizens",
+ headingHi:"नागरिकों के लिए समान नागरिक संहिता",
+ english:"The State shall endeavour to secure for citizens a uniform civil code throughout the territory of India.",
+ hindi:"राज्य भारत के पूरे क्षेत्र में नागरिकों के लिए समान नागरिक संहिता लागू करने का प्रयास करेगा।"
+},
+{
+ number:"45",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"Provision for early childhood care and education to children below the age of six years",
+ headingHi:"छह वर्ष से कम आयु के बच्चों की प्रारंभिक देखभाल और शिक्षा",
+ english:"The State shall endeavour to provide early childhood care and education for all children until they complete the age of six years.",
+ hindi:"राज्य छह वर्ष की आयु पूरी करने तक सभी बच्चों के लिए प्रारंभिक देखभाल और शिक्षा प्रदान करने का प्रयास करेगा।"
+},
+{
+ number:"46",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"Promotion of educational and economic interests of Scheduled Castes, Scheduled Tribes and other weaker sections",
+ headingHi:"अनुसूचित जातियों, अनुसूचित जनजातियों और कमजोर वर्गों के शैक्षणिक और आर्थिक हितों को बढ़ावा देना",
+ english:"The State shall promote with special care the educational and economic interests of weaker sections, particularly Scheduled Castes and Scheduled Tribes, and protect them from social injustice and exploitation.",
+ hindi:"राज्य कमजोर वर्गों, विशेषकर अनुसूचित जातियों और अनुसूचित जनजातियों के शैक्षणिक और आर्थिक हितों को विशेष ध्यान से बढ़ावा देगा और उन्हें सामाजिक अन्याय तथा शोषण से बचाएगा।"
+},
+{
+ number:"47",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"Duty of the State to raise the level of nutrition and the standard of living and to improve public health",
+ headingHi:"पोषण स्तर, जीवन स्तर और सार्वजनिक स्वास्थ्य में सुधार करना राज्य का कर्तव्य",
+ english:"The State shall regard raising the level of nutrition, standard of living and improvement of public health as among its primary duties.",
+ hindi:"राज्य पोषण स्तर, जीवन स्तर और सार्वजनिक स्वास्थ्य में सुधार को अपने प्रमुख कर्तव्यों में मानेगा।"
+},
+{
+ number:"48",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"Organisation of agriculture and animal husbandry",
+ headingHi:"कृषि और पशुपालन का संगठन",
+ english:"The State shall endeavour to organise agriculture and animal husbandry on modern and scientific lines and take steps for preserving and improving breeds and prohibiting the slaughter of specified cattle.",
+ hindi:"राज्य कृषि और पशुपालन को आधुनिक और वैज्ञानिक तरीकों से संगठित करने तथा पशुओं की नस्लों में सुधार और संरक्षण के लिए प्रयास करेगा।"
+},
+{
+ number:"48A",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"Protection and improvement of environment and safeguarding of forests and wildlife",
+ headingHi:"पर्यावरण का संरक्षण और सुधार तथा वन और वन्यजीवों की रक्षा",
+ english:"The State shall endeavour to protect and improve the environment and safeguard the forests and wildlife of the country.",
+ hindi:"राज्य पर्यावरण की रक्षा और सुधार तथा देश के वनों और वन्यजीवों की सुरक्षा का प्रयास करेगा।"
+},
+{
+ number:"49",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"Protection of monuments and places and objects of national importance",
+ headingHi:"राष्ट्रीय महत्व के स्मारकों और स्थानों का संरक्षण",
+ english:"The State shall protect monuments, places and objects declared by or under law to be of national importance.",
+ hindi:"राज्य उन स्मारकों, स्थानों और वस्तुओं का संरक्षण करेगा जिन्हें कानून द्वारा राष्ट्रीय महत्व का घोषित किया गया है।"
+},
+{
+ number:"50",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"Separation of judiciary from executive",
+ headingHi:"न्यायपालिका को कार्यपालिका से अलग करना",
+ english:"The State shall take steps to separate the judiciary from the executive in the public services of the State.",
+ hindi:"राज्य की लोक सेवाओं में न्यायपालिका को कार्यपालिका से अलग करने के कदम उठाए जाएंगे।"
+},
+{
+ number:"51",partId:4,partName:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",
+ headingEn:"Promotion of international peace and security",
+ headingHi:"अंतरराष्ट्रीय शांति और सुरक्षा को बढ़ावा देना",
+ english:"The State shall endeavour to promote international peace and security, maintain just and honourable relations between nations, foster respect for international law and encourage settlement of international disputes by arbitration.",
+ hindi:"राज्य अंतरराष्ट्रीय शांति और सुरक्षा, राष्ट्रों के बीच सम्मानजनक संबंध, अंतरराष्ट्रीय कानून का सम्मान तथा मध्यस्थता द्वारा विवादों के समाधान को बढ़ावा देने का प्रयास करेगा।"
 }
+window.CONSTITUTION_PARTS.push({
+  id: 5,
+  en: "PART V – THE UNION",
+  hi: "भाग V – संघ",
+  range: "Articles 52–151"
+});
 
-function move(direction){
- current=Math.max(0,Math.min(articles.length-1,current+direction));
- render();
- window.scrollTo({top:0,behavior:"smooth"});
+window.CONSTITUTION_ARTICLES.push(
+{
+ number:"52",partId:5,partName:"The Union",
+ headingEn:"The President of India",
+ headingHi:"भारत का राष्ट्रपति",
+ english:"There shall be a President of India.",
+ hindi:"भारत का एक राष्ट्रपति होगा।"
+},
+{
+ number:"53",partId:5,partName:"The Union",
+ headingEn:"Executive power of the Union",
+ headingHi:"संघ की कार्यपालिका शक्ति",
+ english:"The executive power of the Union is vested in the President and is exercised according to the Constitution.",
+ hindi:"संघ की कार्यपालिका शक्ति राष्ट्रपति में निहित होती है और संविधान के अनुसार प्रयोग की जाती है।"
+},
+{
+ number:"54",partId:5,partName:"The Union",
+ headingEn:"Election of President",
+ headingHi:"राष्ट्रपति का निर्वाचन",
+ english:"The President is elected by an electoral college consisting of elected members of Parliament and elected members of the Legislative Assemblies of States and certain Union Territories.",
+ hindi:"राष्ट्रपति का निर्वाचन संसद के निर्वाचित सदस्यों तथा राज्यों और कुछ केंद्रशासित प्रदेशों की विधानसभाओं के निर्वाचित सदस्यों से बने निर्वाचक मंडल द्वारा होता है।"
+},
+{
+ number:"55",partId:5,partName:"The Union",
+ headingEn:"Manner of election of President",
+ headingHi:"राष्ट्रपति के निर्वाचन की रीति",
+ english:"The election of the President is conducted through proportional representation by means of the single transferable vote and secret ballot.",
+ hindi:"राष्ट्रपति का निर्वाचन आनुपातिक प्रतिनिधित्व प्रणाली, एकल संक्रमणीय मत तथा गुप्त मतदान द्वारा होता है।"
+},
+{
+ number:"56",partId:5,partName:"The Union",
+ headingEn:"Term of office of President",
+ headingHi:"राष्ट्रपति का कार्यकाल",
+ english:"The President holds office for five years, subject to the provisions of the Constitution.",
+ hindi:"राष्ट्रपति संविधान के प्रावधानों के अधीन पाँच वर्ष तक पद धारण करता है।"
+},
+{
+ number:"57",partId:5,partName:"The Union",
+ headingEn:"Eligibility for re-election",
+ headingHi:"पुनर्निर्वाचन की पात्रता",
+ english:"A person who holds or has held office as President is eligible for re-election, subject to the Constitution.",
+ hindi:"जो व्यक्ति राष्ट्रपति पद पर है या रह चुका है, वह संविधान के अधीन पुनः निर्वाचित होने के योग्य है।"
+},
+{
+ number:"58",partId:5,partName:"The Union",
+ headingEn:"Qualifications for election as President",
+ headingHi:"राष्ट्रपति निर्वाचित होने की योग्यताएँ",
+ english:"A candidate must be a citizen of India, at least 35 years old, qualified for election as a member of the Lok Sabha, and must not hold an office of profit.",
+ hindi:"उम्मीदवार भारत का नागरिक, कम से कम 35 वर्ष का, लोकसभा सदस्य चुने जाने योग्य होना चाहिए तथा लाभ का पद धारण नहीं करना चाहिए।"
+},
+{
+ number:"59",partId:5,partName:"The Union",
+ headingEn:"Conditions of President's office",
+ headingHi:"राष्ट्रपति के पद की शर्तें",
+ english:"The President cannot be a member of Parliament or a State Legislature and is entitled to official residence and emoluments as provided by law.",
+ hindi:"राष्ट्रपति संसद या राज्य विधानमंडल का सदस्य नहीं हो सकता तथा उसे कानून के अनुसार सरकारी निवास और वेतन-भत्ते मिलते हैं।"
+},
+{
+ number:"60",partId:5,partName:"The Union",
+ headingEn:"Oath or affirmation by the President",
+ headingHi:"राष्ट्रपति की शपथ या प्रतिज्ञान",
+ english:"The President takes an oath to preserve, protect and defend the Constitution and the law.",
+ hindi:"राष्ट्रपति संविधान और कानून का संरक्षण, परिरक्षण और बचाव करने की शपथ लेता है।"
+},
+{
+ number:"61",partId:5,partName:"The Union",
+ headingEn:"Procedure for impeachment of the President",
+ headingHi:"राष्ट्रपति पर महाभियोग की प्रक्रिया",
+ english:"The President may be impeached for violation of the Constitution through the procedure laid down in this Article.",
+ hindi:"संविधान के उल्लंघन के आधार पर इस अनुच्छेद में निर्धारित प्रक्रिया द्वारा राष्ट्रपति पर महाभियोग चलाया जा सकता है।"
+},
+{
+ number:"62",partId:5,partName:"The Union",
+ headingEn:"Time of holding election to fill vacancy",
+ headingHi:"राष्ट्रपति पद की रिक्ति भरने के लिए चुनाव का समय",
+ english:"An election to fill a vacancy in the office of President must be held within the time prescribed by this Article.",
+ hindi:"राष्ट्रपति पद में रिक्ति होने पर इस अनुच्छेद में निर्धारित समय के भीतर चुनाव कराया जाना आवश्यक है।"
+},
+{
+ number:"63",partId:5,partName:"The Union",
+ headingEn:"The Vice-President of India",
+ headingHi:"भारत का उपराष्ट्रपति",
+ english:"There shall be a Vice-President of India.",
+ hindi:"भारत का एक उपराष्ट्रपति होगा।"
+},
+{
+ number:"64",partId:5,partName:"The Union",
+ headingEn:"Vice-President as ex officio Chairman of Council of States",
+ headingHi:"राज्यसभा का पदेन सभापति",
+ english:"The Vice-President is the ex officio Chairman of the Council of States (Rajya Sabha).",
+ hindi:"उपराष्ट्रपति राज्यसभा का पदेन सभापति होता है।"
+},
+{
+ number:"65",partId:5,partName:"The Union",
+ headingEn:"Vice-President to act as President",
+ headingHi:"राष्ट्रपति के रूप में कार्य करने वाला उपराष्ट्रपति",
+ english:"The Vice-President acts as President when a vacancy occurs or performs the President's functions during absence or inability.",
+ hindi:"राष्ट्रपति का पद रिक्त होने या राष्ट्रपति के कार्य करने में असमर्थ होने पर उपराष्ट्रपति राष्ट्रपति के रूप में कार्य करता है।"
+},
+{
+ number:"66",partId:5,partName:"The Union",
+ headingEn:"Election of Vice-President",
+ headingHi:"उपराष्ट्रपति का निर्वाचन",
+ english:"The Vice-President is elected by members of both Houses of Parliament through proportional representation by means of the single transferable vote and secret ballot.",
+ hindi:"उपराष्ट्रपति का निर्वाचन संसद के दोनों सदनों के सदस्यों द्वारा आनुपातिक प्रतिनिधित्व, एकल संक्रमणीय मत और गुप्त मतदान से होता है।"
+},
+{
+ number:"67",partId:5,partName:"The Union",
+ headingEn:"Term of office of Vice-President",
+ headingHi:"उपराष्ट्रपति का कार्यकाल",
+ english:"The Vice-President holds office for five years and may resign or be removed according to the Constitution.",
+ hindi:"उपराष्ट्रपति पाँच वर्ष तक पद धारण करता है और संविधान के अनुसार इस्तीफा दे सकता है या पद से हटाया जा सकता है।"
+},
+{
+ number:"68",partId:5,partName:"The Union",
+ headingEn:"Time of holding election to fill vacancy",
+ headingHi:"उपराष्ट्रपति पद की रिक्ति भरने के लिए चुनाव",
+ english:"An election to fill a vacancy in the office of Vice-President must be held within the time prescribed by this Article.",
+ hindi:"उपराष्ट्रपति पद में रिक्ति होने पर इस अनुच्छेद के अनुसार निर्धारित समय में चुनाव कराया जाता है।"
+},
+{
+ number:"69",partId:5,partName:"The Union",
+ headingEn:"Oath or affirmation by the Vice-President",
+ headingHi:"उपराष्ट्रपति की शपथ",
+ english:"The Vice-President takes an oath or affirmation before entering office.",
+ hindi:"उपराष्ट्रपति पद ग्रहण करने से पहले शपथ या प्रतिज्ञान करता है।"
+},
+{
+ number:"70",partId:5,partName:"The Union",
+ headingEn:"Discharge of President's functions in other contingencies",
+ headingHi:"अन्य परिस्थितियों में राष्ट्रपति के कार्यों का निर्वहन",
+ english:"Parliament may make provisions for the discharge of the President's functions in contingencies not otherwise provided for.",
+ hindi:"ऐसी परिस्थितियों में, जिनका अन्यथा प्रावधान नहीं है, संसद राष्ट्रपति के कार्यों के निर्वहन के लिए व्यवस्था कर सकती है।"
+},
+{
+ number:"71",partId:5,partName:"The Union",
+ headingEn:"Matters relating to election of President or Vice-President",
+ headingHi:"राष्ट्रपति और उपराष्ट्रपति के निर्वाचन से संबंधित विषय",
+ english:"Doubts and disputes relating to the election of the President or Vice-President are decided by the Supreme Court.",
+ hindi:"राष्ट्रपति या उपराष्ट्रपति के निर्वाचन से संबंधित विवादों और संदेहों का निर्णय सर्वोच्च न्यायालय करता है।"
+},
+{
+ number:"72",partId:5,partName:"The Union",
+ headingEn:"Power of President to grant pardons",
+ headingHi:"राष्ट्रपति की क्षमादान शक्ति",
+ english:"The President has power to grant pardons, reprieves, respites, remissions, suspensions or commutations of sentences in specified cases.",
+ hindi:"राष्ट्रपति को कुछ मामलों में क्षमा, दंडविराम, राहत, दंड में छूट, निलंबन या दंड परिवर्तन की शक्ति प्राप्त है।"
+},
+{
+ number:"73",partId:5,partName:"The Union",
+ headingEn:"Extent of executive power of the Union",
+ headingHi:"संघ की कार्यपालिका शक्ति का विस्तार",
+ english:"This Article defines the extent of the executive power of the Union.",
+ hindi:"यह अनुच्छेद संघ की कार्यपालिका शक्ति के विस्तार को निर्धारित करता है।"
+},
+{
+ number:"74",partId:5,partName:"The Union",
+ headingEn:"Council of Ministers to aid and advise President",
+ headingHi:"राष्ट्रपति को सहायता और सलाह देने के लिए मंत्रिपरिषद",
+ english:"There shall be a Council of Ministers headed by the Prime Minister to aid and advise the President.",
+ hindi:"राष्ट्रपति को सहायता और सलाह देने के लिए प्रधानमंत्री के नेतृत्व में मंत्रिपरिषद होगी।"
+},
+{
+ number:"75",partId:5,partName:"The Union",
+ headingEn:"Other provisions as to Ministers",
+ headingHi:"मंत्रियों के संबंध में अन्य प्रावधान",
+ english:"This Article deals with the appointment, tenure, responsibility and other conditions relating to Union Ministers.",
+ hindi:"यह अनुच्छेद केंद्रीय मंत्रियों की नियुक्ति, कार्यकाल, उत्तरदायित्व और अन्य शर्तों से संबंधित है।"
+},
+{
+ number:"76",partId:5,partName:"The Union",
+ headingEn:"Attorney-General for India",
+ headingHi:"भारत का महान्यायवादी",
+ english:"The President appoints the Attorney-General for India, who is the chief legal adviser to the Government of India.",
+ hindi:"राष्ट्रपति भारत के महान्यायवादी की नियुक्ति करता है, जो भारत सरकार का मुख्य कानूनी सलाहकार होता है।"
+},
+{
+ number:"77",partId:5,partName:"The Union",
+ headingEn:"Conduct of business of the Government of India",
+ headingHi:"भारत सरकार के कार्यों का संचालन",
+ english:"This Article provides for the conduct of business of the Government of India in the name of the President.",
+ hindi:"यह अनुच्छेद राष्ट्रपति के नाम से भारत सरकार के कार्यों के संचालन का प्रावधान करता है।"
+},
+{
+ number:"78",partId:5,partName:"The Union",
+ headingEn:"Duties of Prime Minister",
+ headingHi:"प्रधानमंत्री के कर्तव्य",
+ english:"The Prime Minister communicates decisions of the Council of Ministers and furnishes information to the President.",
+ hindi:"प्रधानमंत्री मंत्रिपरिषद के निर्णयों की जानकारी राष्ट्रपति को देता है और आवश्यक सूचनाएँ उपलब्ध कराता है।"
 }
-
-function openArticle(i){
- current=i;
- render();
- window.scrollTo({top:0,behavior:"smooth"});
-}
-
-document.getElementById("index").innerHTML=articles.map((a,i)=>
-`<button onclick="openArticle(${i})">Article ${a.n} – ${a.h}</button>`
-).join("");
-
-render();
-</script>
-</body>
-</html>
+);
+);
   
+];
