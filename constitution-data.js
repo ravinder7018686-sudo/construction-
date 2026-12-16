@@ -1,139 +1,213 @@
 
-window.CONSTITUTION_PARTS = [
-  {id:1,en:"PART I – THE UNION AND ITS TERRITORY",hi:"भाग I – संघ और उसका राज्यक्षेत्र",range:"Articles 1–4"},
-  {id:2,en:"PART II – CITIZENSHIP",hi:"भाग II – नागरिकता",range:"Articles 5–11"},
-  {id:3,en:"PART III – FUNDAMENTAL RIGHTS",hi:"भाग III – मौलिक अधिकार",range:"Articles 12–35"},
-  {id:4,en:"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",hi:"भाग IV – राज्य की नीति के निदेशक तत्व",range:"Articles 36–51"},
-  {id:5,en:"PART V – THE UNION",hi:"भाग V – संघ",range:"Articles 52–151"}
+window.FUNDAMENTAL_RIGHTS = [
+{
+number:"12",
+headingEn:"Definition of State",
+headingHi:"राज्य की परिभाषा",
+english:"For Part III, State includes the Government and Parliament of India, State Governments and Legislatures, and local or other authorities within the territory of India or under the control of the Government of India.",
+hindi:"भाग III के लिए राज्य में भारत सरकार और संसद, राज्य सरकारें और विधानमंडल तथा भारत के क्षेत्र में या भारत सरकार के नियंत्रण में आने वाले स्थानीय और अन्य प्राधिकरण शामिल हैं।"
+},
+{
+number:"13",
+headingEn:"Laws inconsistent with Fundamental Rights",
+headingHi:"मौलिक अधिकारों से असंगत कानून",
+english:"Laws inconsistent with Fundamental Rights are void to the extent of inconsistency. This Article provides an important basis for judicial review.",
+hindi:"मौलिक अधिकारों से असंगत कानून उस सीमा तक शून्य होंगे जिस सीमा तक वे असंगत हैं। यह अनुच्छेद न्यायिक समीक्षा का महत्वपूर्ण आधार है।"
+},
+{
+number:"14",
+headingEn:"Equality before law",
+headingHi:"कानून के समक्ष समानता",
+english:"The State shall not deny to any person equality before the law or equal protection of the laws within India.",
+hindi:"राज्य भारत के क्षेत्र में किसी भी व्यक्ति को कानून के समक्ष समानता या कानूनों के समान संरक्षण से वंचित नहीं करेगा।"
+},
+{
+number:"15",
+headingEn:"Prohibition of discrimination",
+headingHi:"भेदभाव का निषेध",
+english:"The State shall not discriminate against any citizen only on grounds of religion, race, caste, sex or place of birth. The Constitution permits specified special provisions for women, children and disadvantaged groups.",
+hindi:"राज्य किसी नागरिक के साथ केवल धर्म, मूलवंश, जाति, लिंग या जन्मस्थान के आधार पर भेदभाव नहीं करेगा। संविधान महिलाओं, बच्चों और वंचित वर्गों के लिए कुछ विशेष प्रावधानों की अनुमति देता है।"
+},
+{
+number:"16",
+headingEn:"Equality of opportunity in public employment",
+headingHi:"लोक नियोजन में अवसर की समानता",
+english:"All citizens shall have equality of opportunity in matters relating to employment or appointment to any office under the State, subject to constitutional provisions and permitted reservations.",
+hindi:"राज्य के अधीन रोजगार या नियुक्ति के मामलों में सभी नागरिकों को समान अवसर प्राप्त होंगे। यह संवैधानिक प्रावधानों और अनुमत आरक्षण के अधीन है।"
+},
+{
+number:"17",
+headingEn:"Abolition of Untouchability",
+headingHi:"अस्पृश्यता का अंत",
+english:"Untouchability is abolished and its practice in any form is forbidden. Enforcement of any disability arising out of untouchability is punishable by law.",
+hindi:"अस्पृश्यता समाप्त की गई है और इसका किसी भी रूप में पालन निषिद्ध है। अस्पृश्यता के आधार पर किसी असमर्थता को लागू करना कानून के अनुसार दंडनीय है।"
+},
+{
+number:"18",
+headingEn:"Abolition of titles",
+headingHi:"उपाधियों का अंत",
+english:"The State shall not confer titles except military or academic distinctions. Citizens of India cannot accept titles from foreign States without the required permission.",
+hindi:"राज्य सैन्य या शैक्षणिक विशिष्टताओं को छोड़कर उपाधियाँ प्रदान नहीं करेगा। भारत के नागरिक आवश्यक अनुमति के बिना विदेशी राज्यों से उपाधियाँ स्वीकार नहीं कर सकते।"
+},
+{
+number:"19",
+headingEn:"Protection of certain rights regarding freedom",
+headingHi:"स्वतंत्रता संबंधी कुछ अधिकारों का संरक्षण",
+english:"Citizens have six freedoms: speech and expression; peaceful assembly without arms; forming associations or unions; free movement throughout India; residence and settlement anywhere in India; and practising any profession or carrying on any occupation, trade or business. These freedoms are subject to constitutional reasonable restrictions.",
+hindi:"नागरिकों को छह स्वतंत्रताएँ प्राप्त हैं: भाषण और अभिव्यक्ति; बिना हथियार शांतिपूर्ण सभा; संगठन या संघ बनाना; पूरे भारत में आवागमन; भारत में कहीं भी निवास और बसना; तथा कोई व्यवसाय, पेशा, व्यापार या रोजगार करना। इन पर संविधान के अनुसार उचित प्रतिबंध लगाए जा सकते हैं।"
+},
+{
+number:"20",
+headingEn:"Protection in respect of conviction for offences",
+headingHi:"अपराधों के लिए दोषसिद्धि के संबंध में संरक्षण",
+english:"Provides three protections: no retrospective criminal punishment, no prosecution and punishment for the same offence more than once, and no compelled self-incrimination.",
+hindi:"यह तीन सुरक्षा देता है: किसी कार्य के लिए बाद में बनाया गया आपराधिक दंड लागू नहीं होगा; एक ही अपराध के लिए एक से अधिक बार अभियोजन और दंड नहीं होगा; तथा किसी व्यक्ति को स्वयं के विरुद्ध गवाही देने के लिए मजबूर नहीं किया जाएगा।"
+},
+{
+number:"21",
+headingEn:"Protection of life and personal liberty",
+headingHi:"प्राण और दैहिक स्वतंत्रता का संरक्षण",
+english:"No person shall be deprived of life or personal liberty except according to procedure established by law. The Supreme Court has interpreted this protection broadly to include dignity and several aspects of a meaningful life.",
+hindi:"किसी व्यक्ति को उसके जीवन या व्यक्तिगत स्वतंत्रता से कानून द्वारा स्थापित प्रक्रिया के अनुसार ही वंचित किया जा सकता है। सर्वोच्च न्यायालय ने इस अधिकार की व्यापक व्याख्या करते हुए गरिमा और सम्मानजनक जीवन के कई पहलुओं को इसमें शामिल किया है।"
+},
+{
+number:"21A",
+headingEn:"Right to education",
+headingHi:"शिक्षा का अधिकार",
+english:"The State shall provide free and compulsory education to all children aged six to fourteen years in the manner determined by law.",
+hindi:"राज्य 6 से 14 वर्ष तक के सभी बच्चों को कानून द्वारा निर्धारित तरीके से निःशुल्क और अनिवार्य शिक्षा प्रदान करेगा।"
+},
+{
+number:"22",
+headingEn:"Protection against arrest and detention",
+headingHi:"गिरफ्तारी और निरोध से संरक्षण",
+english:"Provides safeguards for arrested persons, including being informed of the grounds of arrest, the right to consult and be defended by a lawyer, and production before the nearest magistrate within 24 hours, excluding journey time. Special rules apply to preventive detention.",
+hindi:"गिरफ्तार व्यक्ति को गिरफ्तारी के कारण बताने, वकील से सलाह लेने और उसके द्वारा बचाव कराने तथा यात्रा के समय को छोड़कर 24 घंटे के भीतर निकटतम मजिस्ट्रेट के सामने पेश करने जैसी सुरक्षा मिलती है। निवारक निरोध के लिए विशेष नियम हैं।"
+},
+{
+number:"23",
+headingEn:"Prohibition of traffic in human beings and forced labour",
+headingHi:"मानव तस्करी और बलात् श्रम का प्रतिषेध",
+english:"Prohibits human trafficking, begar and other similar forms of forced labour. Contravention is punishable by law.",
+hindi:"मानव तस्करी, बेगार और अन्य प्रकार के जबरन श्रम पर प्रतिबंध लगाता है। इसका उल्लंघन कानून के अनुसार दंडनीय है।"
+},
+{
+number:"24",
+headingEn:"Prohibition of employment of children in factories, etc.",
+headingHi:"कारखानों आदि में बालकों के नियोजन का प्रतिषेध",
+english:"No child below fourteen years shall be employed in any factory or mine or engaged in any other hazardous employment.",
+hindi:"14 वर्ष से कम आयु के किसी बच्चे को कारखाने या खदान में अथवा किसी अन्य खतरनाक रोजगार में नहीं लगाया जाएगा।"
+},
+{
+number:"25",
+headingEn:"Freedom of conscience and free profession, practice and propagation of religion",
+headingHi:"अंतःकरण की स्वतंत्रता और धर्म को मानने, आचरण करने तथा प्रचार करने की स्वतंत्रता",
+english:"All persons are equally entitled to freedom of conscience and the right freely to profess, practise and propagate religion, subject to public order, morality, health and other constitutional provisions.",
+hindi:"सभी व्यक्तियों को अंतःकरण की स्वतंत्रता तथा धर्म को मानने, आचरण करने और प्रचार करने का समान अधिकार है। यह सार्वजनिक व्यवस्था, नैतिकता, स्वास्थ्य और अन्य संवैधानिक प्रावधानों के अधीन है।"
+},
+{
+number:"26",
+headingEn:"Freedom to manage religious affairs",
+headingHi:"धार्मिक कार्यों के प्रबंधन की स्वतंत्रता",
+english:"Every religious denomination or section thereof has the right to establish and maintain institutions for religious and charitable purposes, manage its own affairs in matters of religion, own and acquire property, and administer such property according to law.",
+hindi:"प्रत्येक धार्मिक संप्रदाय या उसके किसी वर्ग को धार्मिक और धर्मार्थ संस्थाएँ स्थापित करने, धार्मिक मामलों का प्रबंधन करने, संपत्ति रखने और प्राप्त करने तथा कानून के अनुसार उसका प्रशासन करने का अधिकार है।"
+},
+{
+number:"27",
+headingEn:"Freedom as to payment of taxes for promotion of any particular religion",
+headingHi:"किसी विशेष धर्म की अभिवृद्धि के लिए करों के भुगतान से स्वतंत्रता",
+english:"No person shall be compelled to pay taxes specifically appropriated for the promotion or maintenance of any particular religion or religious denomination.",
+hindi:"किसी व्यक्ति को किसी विशेष धर्म या धार्मिक संप्रदाय के प्रचार या रखरखाव के लिए विशेष रूप से निर्धारित कर देने के लिए बाध्य नहीं किया जाएगा।"
+},
+{
+number:"28",
+headingEn:"Freedom as to attendance at religious instruction or religious worship in certain educational institutions",
+headingHi:"कुछ शिक्षण संस्थाओं में धार्मिक शिक्षा या उपासना में उपस्थित होने की स्वतंत्रता",
+english:"Regulates religious instruction and worship in educational institutions. No religious instruction shall be provided in institutions wholly maintained out of State funds, subject to the constitutional exception. Consent is required in specified cases.",
+hindi:"शिक्षण संस्थानों में धार्मिक शिक्षा और उपासना को नियंत्रित करता है। संविधान में दिए गए अपवाद के अधीन, राज्य निधि से पूरी तरह संचालित संस्थानों में धार्मिक शिक्षा नहीं दी जाएगी। कुछ मामलों में सहमति आवश्यक है।"
+},
+{
+number:"29",
+headingEn:"Protection of interests of minorities",
+headingHi:"अल्पसंख्यक वर्गों के हितों का संरक्षण",
+english:"Any section of citizens having a distinct language, script or culture has the right to conserve it. No citizen shall be denied admission to State-maintained or State-aided educational institutions only on specified grounds.",
+hindi:"विशिष्ट भाषा, लिपि या संस्कृति रखने वाले नागरिकों के किसी भी वर्ग को उसे सुरक्षित रखने का अधिकार है। किसी नागरिक को निर्धारित आधारों पर राज्य द्वारा संचालित या सहायता प्राप्त शिक्षण संस्थानों में प्रवेश से वंचित नहीं किया जाएगा।"
+},
+{
+number:"30",
+headingEn:"Right of minorities to establish and administer educational institutions",
+headingHi:"शिक्षण संस्थाओं की स्थापना और प्रशासन करने का अल्पसंख्यकों का अधिकार",
+english:"All minorities, whether based on religion or language, have the right to establish and administer educational institutions of their choice. The Constitution also provides protection concerning compulsory acquisition of property of such institutions.",
+hindi:"धर्म या भाषा पर आधारित सभी अल्पसंख्यकों को अपनी पसंद के शिक्षण संस्थान स्थापित करने और उनका प्रशासन करने का अधिकार है। संविधान ऐसी संस्थाओं की संपत्ति के अनिवार्य अधिग्रहण के संबंध में भी संरक्षण देता है।"
+},
+{
+number:"31",
+headingEn:"Compulsory acquisition of property – Repealed",
+headingHi:"संपत्ति का अनिवार्य अर्जन – निरस्त",
+english:"Article 31 was repealed by the Constitution (Forty-fourth Amendment) Act, 1978. The right to property is now a constitutional right under Article 300A, outside Part III.",
+hindi:"अनुच्छेद 31 को संविधान के 44वें संशोधन अधिनियम, 1978 द्वारा निरस्त किया गया। संपत्ति का अधिकार अब भाग III से बाहर अनुच्छेद 300A के अंतर्गत संवैधानिक अधिकार है।"
+},
+{
+number:"31A",
+headingEn:"Saving of laws providing for acquisition of estates, etc.",
+headingHi:"संपदाओं के अर्जन आदि के लिए उपबंध करने वाले कानूनों का संरक्षण",
+english:"Protects specified categories of laws, including certain laws relating to acquisition of estates and land reforms, subject to constitutional conditions.",
+hindi:"संपदा अधिग्रहण और भूमि सुधार से संबंधित कुछ कानूनों सहित निर्धारित श्रेणियों के कानूनों को संवैधानिक शर्तों के अधीन संरक्षण देता है।"
+},
+{
+number:"31B",
+headingEn:"Validation of certain Acts and Regulations",
+headingHi:"कुछ अधिनियमों और विनियमों का विधिमान्यकरण",
+english:"Provides protection to Acts and Regulations placed in the Ninth Schedule, subject to the basic structure doctrine and judicial review as developed by the Supreme Court.",
+hindi:"नौवीं अनुसूची में रखे गए अधिनियमों और विनियमों को सर्वोच्च न्यायालय द्वारा विकसित मूल संरचना सिद्धांत और न्यायिक समीक्षा के अधीन संरक्षण देता है।"
+},
+{
+number:"31C",
+headingEn:"Saving of laws giving effect to certain Directive Principles",
+headingHi:"कुछ नीति-निर्देशक तत्वों को लागू करने वाले कानूनों का संरक्षण",
+english:"Protects qualifying laws implementing Article 39(b) and Article 39(c) against challenges under Articles 14 and 19, subject to the Supreme Court's interpretation.",
+hindi:"अनुच्छेद 39(b) और 39(c) को लागू करने वाले निर्धारित कानूनों को सर्वोच्च न्यायालय की व्याख्या के अधीन अनुच्छेद 14 और 19 की चुनौतियों से संरक्षण देता है।"
+},
+{
+number:"31D",
+headingEn:"Anti-national activities – Omitted",
+headingHi:"राष्ट्र-विरोधी गतिविधियाँ – लोप",
+english:"Article 31D was inserted by the 42nd Amendment and omitted by the 43rd Constitutional Amendment Act, 1977.",
+hindi:"अनुच्छेद 31D को 42वें संशोधन द्वारा जोड़ा गया था और 43वें संविधान संशोधन अधिनियम, 1977 द्वारा लोप कर दिया गया।"
+},
+{
+number:"32",
+headingEn:"Remedies for enforcement of rights conferred by this Part",
+headingHi:"इस भाग द्वारा प्रदत्त अधिकारों को लागू कराने के लिए उपचार",
+english:"Guarantees the right to move the Supreme Court for enforcement of Fundamental Rights. The Supreme Court may issue writs including Habeas Corpus, Mandamus, Prohibition, Certiorari and Quo Warranto.",
+hindi:"मौलिक अधिकारों को लागू कराने के लिए सर्वोच्च न्यायालय जाने का अधिकार देता है। सर्वोच्च न्यायालय बंदी प्रत्यक्षीकरण, परमादेश, प्रतिषेध, उत्प्रेषण और अधिकार-पृच्छा जैसी रिट जारी कर सकता है।"
+},
+{
+number:"32A",
+headingEn:"Constitutional validity of State laws – Omitted",
+headingHi:"राज्य के कानूनों की संवैधानिक वैधता – लोप",
+english:"Article 32A was inserted by the 42nd Amendment and omitted by the 43rd Constitutional Amendment Act, 1977.",
+hindi:"अनुच्छेद 32A को 42वें संशोधन द्वारा जोड़ा गया था और 43वें संविधान संशोधन अधिनियम, 1977 द्वारा लोप कर दिया गया।"
+},
+{
+number:"33",
+headingEn:"Power of Parliament to modify rights in their application to Forces",
+headingHi:"सेनाओं आदि पर मौलिक अधिकारों के लागू होने में परिवर्तन करने की संसद की शक्ति",
+english:"Parliament may by law determine the extent to which Fundamental Rights may be restricted or modified for members of the Armed Forces, forces charged with maintaining public order and certain other services.",
+hindi:"संसद कानून द्वारा सशस्त्र बलों, सार्वजनिक व्यवस्था बनाए रखने वाले बलों और कुछ अन्य सेवाओं के सदस्यों पर मौलिक अधिकारों को किस सीमा तक प्रतिबंधित या संशोधित किया जा सकता है, यह निर्धारित कर सकती है।"
+},
+{
+number:"34",
+headingEn:"Restriction on rights while martial law is in force in any area",
+headingHi:"किसी क्षेत्र में सेना विधि लागू होने पर अधिकारों पर प्रतिबंध",
+english:"Parliament may by law indemnify persons in the service of the Union or a State, or other persons, for acts done in connection with the maintenance or restoration of order in an area where martial law was in force.",
+hindi:"संसद कानून द्वारा संघ या राज्य की सेवा में कार्यरत व्यक्तियों अथवा अन्य व्यक्तियों को उस क्षेत्र में व्यवस्था बनाए रखने या बहाल करने के संबंध में किए गए कार्यों के लिए संरक्षण दे सकती है जहाँ सेना विधि लागू थी।"
+},
+{
+number:"35",
+headingEn:"Legislation to give effect to the provisions of this Part",
+headingHi:"इस भाग के उपबंधों को प्रभावी करने के लिए विधान",
+english:"Parliament has exclusive power to make laws on certain matters specified in Part III, including matters relating to the rights and penalties covered by this Part.",
+hindi:"भाग III में निर्दिष्ट कुछ विषयों पर कानून बनाने की विशेष शक्ति संसद को प्राप्त है। इसमें इस भाग के अधिकारों और दंड से संबंधित विषय शामिल हैं।"
+}
 ];
-
-window.CONSTITUTION_ARTICLES = [];
-
-const addArticles = (partId, partName, rows) => {
-  rows.forEach(r => {
-    window.CONSTITUTION_ARTICLES.push({
-      number: r[0],
-      partId: partId,
-      partName: partName,
-      headingEn: r[1],
-      headingHi: r[2],
-      english: r[3],
-      hindi: r[4]
-    });
-  });
-};
-
-/* PART I – ARTICLES 1–4 */
-
-addArticles(1,"PART I – THE UNION AND ITS TERRITORY",[
-["1","Name and territory of the Union","संघ का नाम और राज्यक्षेत्र","India, that is Bharat, shall be a Union of States. The territory of India includes States, Union Territories and territories that may be acquired.","भारत अर्थात इंडिया, राज्यों का संघ होगा। भारत के राज्यक्षेत्र में राज्य, संघ राज्य क्षेत्र और प्राप्त किए जाने वाले अन्य राज्यक्षेत्र शामिल हैं।"],
-["2","Admission or establishment of new States","नए राज्यों का प्रवेश या स्थापना","Parliament may by law admit new States into the Union or establish new States.","संसद कानून द्वारा नए राज्यों को संघ में प्रवेश दे सकती है या उनकी स्थापना कर सकती है।"],
-["3","Formation of new States and alteration of areas, boundaries or names","नए राज्यों का निर्माण तथा क्षेत्र, सीमा या नाम में परिवर्तन","Parliament may form new States and alter the area, boundaries or name of existing States according to the constitutional procedure.","संसद संवैधानिक प्रक्रिया के अनुसार नए राज्य बना सकती है और मौजूदा राज्यों के क्षेत्र, सीमाओं या नाम में परिवर्तन कर सकती है।"],
-["4","Laws made under Articles 2 and 3","अनुच्छेद 2 और 3 के अधीन बनाए गए कानून","Laws under Articles 2 and 3 may amend the First and Fourth Schedules and are not treated as amendments under Article 368.","अनुच्छेद 2 और 3 के अधीन बनाए गए कानून पहली और चौथी अनुसूची में परिवर्तन कर सकते हैं। इन्हें अनुच्छेद 368 के तहत संविधान संशोधन नहीं माना जाता।"]
-]);
-
-/* PART II – ARTICLES 5–11 */
-
-addArticles(2,"PART II – CITIZENSHIP",[
-["5","Citizenship at the commencement of the Constitution","संविधान के प्रारंभ पर नागरिकता","This Article provided citizenship at the commencement of the Constitution based on domicile and specified conditions of birth, parentage or residence.","यह अनुच्छेद संविधान लागू होने के समय अधिवास तथा जन्म, माता-पिता या निवास की निर्धारित शर्तों के आधार पर नागरिकता प्रदान करता था।"],
-["6","Rights of citizenship of certain persons who migrated to India from Pakistan","पाकिस्तान से भारत आए कुछ व्यक्तियों की नागरिकता","Deals with citizenship of certain persons who migrated from Pakistan to India, subject to specified conditions.","यह पाकिस्तान से भारत आए कुछ व्यक्तियों की नागरिकता से संबंधित है और निर्धारित शर्तें लागू करता है।"],
-["7","Rights of citizenship of certain migrants to Pakistan","पाकिस्तान प्रवास करने वाले कुछ व्यक्तियों की नागरिकता","Deals with persons who migrated from India to Pakistan after 1 March 1947, with an exception for certain returnees.","यह 1 मार्च 1947 के बाद भारत से पाकिस्तान गए व्यक्तियों से संबंधित है। कुछ परिस्थितियों में वापस लौटने वालों के लिए अपवाद है।"],
-["8","Rights of citizenship of certain persons of Indian origin residing outside India","भारत के बाहर रहने वाले भारतीय मूल के कुछ व्यक्तियों की नागरिकता","Provides for citizenship by registration of certain persons of Indian origin residing outside India.","भारत के बाहर रहने वाले कुछ भारतीय मूल के व्यक्तियों को पंजीकरण द्वारा नागरिकता प्राप्त करने का प्रावधान करता है।"],
-["9","Persons voluntarily acquiring citizenship of a foreign State not to be citizens","विदेशी राज्य की नागरिकता स्वेच्छा से प्राप्त करने वाले व्यक्ति नागरिक नहीं होंगे","A person who voluntarily acquires foreign citizenship shall not be a citizen under this Part.","जो व्यक्ति स्वेच्छा से किसी विदेशी देश की नागरिकता प्राप्त करता है, वह इस भाग के अंतर्गत भारतीय नागरिक नहीं होगा।"],
-["10","Continuance of the rights of citizenship","नागरिकता के अधिकारों का बना रहना","Citizenship continues subject to laws made by Parliament.","संसद द्वारा बनाए गए कानूनों के अधीन नागरिकता जारी रहती है।"],
-["11","Parliament to regulate the right of citizenship by law","नागरिकता के अधिकार को कानून द्वारा विनियमित करने की संसद की शक्ति","Parliament may make laws regarding acquisition and termination of citizenship and other citizenship matters.","संसद नागरिकता प्राप्त करने, समाप्त करने और उससे संबंधित अन्य विषयों पर कानून बना सकती है।"]
-]);
-
-/* PART III – ARTICLES 12–35 */
-
-addArticles(3,"PART III – FUNDAMENTAL RIGHTS",[
-["12","Definition of State","राज्य की परिभाषा","Defines State for Part III. It includes the Government and Parliament of India, State Governments and Legislatures, and local or other authorities.","भाग III के लिए राज्य की परिभाषा देता है। इसमें भारत सरकार, संसद, राज्य सरकारें, विधानमंडल तथा स्थानीय और अन्य प्राधिकरण शामिल हैं।"],
-["13","Laws inconsistent with Fundamental Rights","मौलिक अधिकारों से असंगत कानून","Laws inconsistent with Fundamental Rights are void to the extent of inconsistency. It supports judicial review.","मौलिक अधिकारों से असंगत कानून उस सीमा तक शून्य होंगे। यह न्यायिक समीक्षा का आधार है।"],
-["14","Equality before law","कानून के समक्ष समानता","The State shall not deny any person equality before the law or equal protection of the laws.","राज्य किसी भी व्यक्ति को कानून के समक्ष समानता या कानूनों के समान संरक्षण से वंचित नहीं करेगा।"],
-["15","Prohibition of discrimination","भेदभाव का निषेध","The State shall not discriminate against citizens only on grounds of religion, race, caste, sex or place of birth. Special provisions are permitted in specified cases.","राज्य केवल धर्म, मूलवंश, जाति, लिंग या जन्मस्थान के आधार पर नागरिकों से भेदभाव नहीं करेगा। कुछ विशेष परिस्थितियों में विशेष प्रावधान बनाए जा सकते हैं।"],
-["16","Equality of opportunity in public employment","लोक नियोजन में अवसर की समानता","Provides equality of opportunity for citizens in public employment, subject to constitutional provisions.","राज्य के अधीन रोजगार और नियुक्तियों में नागरिकों को समान अवसर प्रदान करता है।"],
-["17","Abolition of Untouchability","अस्पृश्यता का अंत","Untouchability is abolished and its practice in any form is forbidden and punishable by law.","अस्पृश्यता समाप्त की गई है। इसका किसी भी रूप में पालन निषिद्ध और कानून के अनुसार दंडनीय है।"],
-["18","Abolition of titles","उपाधियों का अंत","The State shall not confer titles except military or academic distinctions. It also regulates foreign titles.","राज्य सैन्य या शैक्षणिक विशिष्टताओं को छोड़कर उपाधियाँ प्रदान नहीं करेगा। यह विदेशी उपाधियों को स्वीकार करने को भी नियंत्रित करता है।"],
-["19","Protection of certain rights regarding freedom","स्वतंत्रता संबंधी कुछ अधिकारों का संरक्षण","Guarantees citizens specified freedoms including speech, peaceful assembly, association, movement, residence and profession, subject to reasonable restrictions.","नागरिकों को भाषण, शांतिपूर्ण सभा, संगठन, आवागमन, निवास और व्यवसाय की स्वतंत्रता देता है। इन पर उचित प्रतिबंध लगाए जा सकते हैं।"],
-["20","Protection in respect of conviction for offences","अपराधों के लिए दोषसिद्धि के संबंध में संरक्षण","Protects against retrospective criminal punishment, double jeopardy and compelled self-incrimination.","पूर्वव्यापी आपराधिक दंड, एक ही अपराध के लिए दोबारा अभियोजन या दंड तथा स्वयं के विरुद्ध गवाही देने के लिए मजबूर किए जाने से सुरक्षा देता है।"],
-["21","Protection of life and personal liberty","प्राण और दैहिक स्वतंत्रता का संरक्षण","No person shall be deprived of life or personal liberty except according to procedure established by law.","किसी व्यक्ति को उसके जीवन या व्यक्तिगत स्वतंत्रता से कानून द्वारा स्थापित प्रक्रिया के अनुसार ही वंचित किया जा सकता है।"],
-["21A","Right to education","शिक्षा का अधिकार","The State shall provide free and compulsory education to children aged six to fourteen years as provided by law.","राज्य 6 से 14 वर्ष तक के बच्चों को कानून के अनुसार निःशुल्क और अनिवार्य शिक्षा प्रदान करेगा।"],
-["22","Protection against arrest and detention","गिरफ्तारी और निरोध से संरक्षण","Provides safeguards concerning arrest and detention, including information about grounds of arrest, legal assistance and production before a magistrate within 24 hours, subject to constitutional exceptions.","गिरफ्तारी और निरोध के संबंध में सुरक्षा देता है। इसमें गिरफ्तारी के कारण जानने, वकील की सहायता लेने और संवैधानिक अपवादों के अधीन 24 घंटे में मजिस्ट्रेट के सामने पेश किए जाने का अधिकार शामिल है।"],
-["23","Prohibition of traffic in human beings and forced labour","मानव तस्करी और बलात् श्रम का प्रतिषेध","Prohibits human trafficking, begar and other similar forms of forced labour.","मानव तस्करी, बेगार और अन्य प्रकार के जबरन श्रम पर प्रतिबंध लगाता है।"],
-["24","Prohibition of employment of children in factories","कारखानों में बालकों के नियोजन का प्रतिषेध","Prohibits employment of children below fourteen years in factories, mines and other hazardous employment.","14 वर्ष से कम आयु के बच्चों को कारखानों, खदानों और अन्य खतरनाक रोजगार में लगाने पर प्रतिबंध लगाता है।"],
-["25","Freedom of conscience and free profession, practice and propagation of religion","अंतःकरण की स्वतंत्रता और धर्म की स्वतंत्र अभिव्यक्ति","All persons have freedom of conscience and the right to profess, practise and propagate religion, subject to constitutional restrictions.","सभी व्यक्तियों को अंतःकरण की स्वतंत्रता तथा धर्म मानने, आचरण करने और प्रचार करने का अधिकार है। यह संवैधानिक प्रतिबंधों के अधीन है।"],
-["26","Freedom to manage religious affairs","धार्मिक कार्यों के प्रबंधन की स्वतंत्रता","Religious denominations may establish institutions and manage their religious affairs, subject to public order, morality and health.","धार्मिक संप्रदाय सार्वजनिक व्यवस्था, नैतिकता और स्वास्थ्य के अधीन धार्मिक संस्थाएँ स्थापित कर सकते हैं और अपने धार्मिक मामलों का प्रबंधन कर सकते हैं।"],
-["27","Freedom from taxes for promotion of a particular religion","किसी विशेष धर्म की अभिवृद्धि के लिए करों से स्वतंत्रता","No person can be compelled to pay taxes specifically used to promote or maintain a particular religion.","किसी व्यक्ति को किसी विशेष धर्म के प्रचार या रखरखाव के लिए विशेष रूप से निर्धारित कर देने के लिए बाध्य नहीं किया जाएगा।"],
-["28","Freedom as to religious instruction in certain educational institutions","कुछ शिक्षण संस्थाओं में धार्मिक शिक्षा से संबंधित स्वतंत्रता","Regulates religious instruction and worship in educational institutions, subject to specified exceptions and consent requirements.","शिक्षण संस्थानों में धार्मिक शिक्षा और उपासना को नियंत्रित करता है। इसमें निर्धारित अपवाद और सहमति संबंधी शर्तें शामिल हैं।"],
-["29","Protection of interests of minorities","अल्पसंख्यक वर्गों के हितों का संरक्षण","Protects the right of citizens having a distinct language, script or culture to conserve it. It also prohibits specified discrimination in educational admission.","विशिष्ट भाषा, लिपि या संस्कृति रखने वाले नागरिकों को उसे सुरक्षित रखने का अधिकार देता है। शिक्षण संस्थानों में प्रवेश के संबंध में निर्धारित भेदभाव को भी रोकता है।"],
-["30","Right of minorities to establish and administer educational institutions","शिक्षण संस्थाओं की स्थापना और प्रशासन करने का अल्पसंख्यकों का अधिकार","Religious and linguistic minorities have the right to establish and administer educational institutions of their choice.","धार्मिक और भाषाई अल्पसंख्यकों को अपनी पसंद के शिक्षण संस्थान स्थापित करने और उनका प्रशासन करने का अधिकार है।"],
-["31","Compulsory acquisition of property – Repealed","संपत्ति का अनिवार्य अर्जन – निरस्त","This Article was repealed by the 44th Constitutional Amendment. The right to property is now protected under Article 300A.","इस अनुच्छेद को 44वें संविधान संशोधन द्वारा निरस्त किया गया। संपत्ति का अधिकार अब अनुच्छेद 300A के अंतर्गत है।"],
-["31A","Saving of laws providing for acquisition of estates, etc.","संपदाओं के अर्जन आदि के लिए उपबंध करने वाले कानूनों का संरक्षण","Protects specified laws relating to acquisition of estates and certain land reforms, subject to constitutional conditions.","भूमि सुधार और संपत्ति अधिग्रहण से संबंधित कुछ निर्धारित कानूनों को संवैधानिक शर्तों के अधीन संरक्षण देता है।"],
-["31B","Validation of certain Acts and Regulations","कुछ अधिनियमों और विनियमों का विधिमान्यकरण","Provides protection to laws placed in the Ninth Schedule, subject to constitutional principles and judicial review.","नौवीं अनुसूची में रखे गए कानूनों को संवैधानिक सिद्धांतों और न्यायिक समीक्षा के अधीन संरक्षण देता है।"],
-["31C","Saving of laws giving effect to certain Directive Principles","कुछ नीति-निर्देशक तत्वों को लागू करने वाले कानूनों का संरक्षण","Protects qualifying laws implementing Article 39(b) and 39(c) against challenges under Articles 14 and 19, as interpreted by the Supreme Court.","अनुच्छेद 39(b) और 39(c) को लागू करने वाले निर्धारित कानूनों को सर्वोच्च न्यायालय की व्याख्या के अनुसार अनुच्छेद 14 और 19 की चुनौतियों से संरक्षण देता है।"],
-["31D","Anti-national activities – Omitted","राष्ट्र-विरोधी गतिविधियाँ – लोप","This Article was omitted by the 43rd Constitutional Amendment Act, 1977.","इस अनुच्छेद को 43वें संविधान संशोधन अधिनियम, 1977 द्वारा लोप कर दिया गया।"],
-["32","Remedies for enforcement of Fundamental Rights","मौलिक अधिकारों को लागू कराने के लिए उपचार","Guarantees the right to approach the Supreme Court for enforcement of Fundamental Rights. The Court may issue constitutional writs.","मौलिक अधिकारों को लागू कराने के लिए सर्वोच्च न्यायालय जाने का अधिकार देता है। न्यायालय संवैधानिक रिट जारी कर सकता है।"],
-["32A","Constitutional validity of State laws – Omitted","राज्य के कानूनों की संवैधानिक वैधता – लोप","This Article was inserted by the 42nd Amendment and omitted by the 43rd Amendment.","यह अनुच्छेद 42वें संशोधन द्वारा जोड़ा गया और 43वें संशोधन द्वारा हटा दिया गया।"],
-["33","Power of Parliament to modify rights in their application to Forces","सेनाओं आदि पर मौलिक अधिकारों में परिवर्तन करने की संसद की शक्ति","Parliament may modify the application of Fundamental Rights to members of the Armed Forces and certain other services.","संसद सशस्त्र बलों और कुछ अन्य सेवाओं के सदस्यों पर मौलिक अधिकारों के लागू होने में परिवर्तन कर सकती है।"],
-["34","Restriction on rights while martial law is in force","जब किसी क्षेत्र में सेना विधि लागू हो तब अधिकारों पर प्रतिबंध","Parliament may indemnify persons for acts done in connection with the maintenance or restoration of order in an area where martial law was in force.","संसद उस क्षेत्र में व्यवस्था बनाए रखने या बहाल करने के संबंध में किए गए कार्यों के लिए व्यक्तियों को संरक्षण दे सकती है जहाँ सेना विधि लागू थी।"],
-["35","Legislation to give effect to this Part","इस भाग को प्रभावी करने के लिए विधान","Parliament has power to make laws on certain matters relating to Fundamental Rights as specified in this Article.","संसद को इस अनुच्छेद में निर्दिष्ट मौलिक अधिकारों से संबंधित कुछ विषयों पर कानून बनाने की शक्ति है।"]
-]);
-
-/* PART IV – ARTICLES 36–51 */
-
-addArticles(4,"PART IV – DIRECTIVE PRINCIPLES OF STATE POLICY",[
-["36","Definition","परिभाषा","In this Part, the expression State has the same meaning as in Part III.","इस भाग में राज्य का वही अर्थ है जो भाग III में दिया गया है।"],
-["37","Application of the principles contained in this Part","इस भाग में दिए गए सिद्धांतों का लागू होना","Directive Principles are not enforceable by courts but are fundamental in the governance of the country.","नीति-निर्देशक तत्व न्यायालय द्वारा लागू नहीं कराए जा सकते, लेकिन देश के शासन में मूलभूत हैं।"],
-["38","State to secure a social order for the promotion of welfare of the people","लोक कल्याण के लिए सामाजिक व्यवस्था की स्थापना","The State shall promote welfare by securing a social order based on social, economic and political justice.","राज्य सामाजिक, आर्थिक और राजनीतिक न्याय पर आधारित व्यवस्था द्वारा लोगों का कल्याण बढ़ाएगा।"],
-["39","Certain principles of policy to be followed by the State","राज्य द्वारा अनुसरण किए जाने वाले कुछ नीति सिद्धांत","Directs the State to secure adequate livelihood, fair distribution of resources, prevention of wealth concentration, equal pay and protection of workers and children.","राज्य को आजीविका, संसाधनों का उचित वितरण, धन के केंद्रीकरण की रोकथाम, समान वेतन और श्रमिकों तथा बच्चों की सुरक्षा सुनिश्चित करने का निर्देश देता है।"],
-["39A","Equal justice and free legal aid","समान न्याय और निःशुल्क विधिक सहायता","The State shall ensure equal justice and provide free legal aid so that justice is not denied due to economic or other disabilities.","राज्य समान न्याय सुनिश्चित करेगा और आर्थिक या अन्य अक्षमताओं के कारण न्याय से वंचित होने से बचाने के लिए निःशुल्क विधिक सहायता देगा।"],
-["40","Organisation of village panchayats","ग्राम पंचायतों का संगठन","The State shall organise village panchayats and give them powers to function as units of self-government.","राज्य ग्राम पंचायतों का संगठन करेगा और उन्हें स्वशासन की इकाइयों के रूप में कार्य करने की शक्तियाँ देगा।"],
-["41","Right to work, education and public assistance in certain cases","कुछ दशाओं में काम, शिक्षा और लोक सहायता का अधिकार","The State shall make effective provision for work, education and public assistance within its economic capacity and development.","राज्य अपनी आर्थिक क्षमता और विकास के भीतर काम, शिक्षा और सार्वजनिक सहायता की व्यवस्था करेगा।"],
-["42","Provision for just and humane conditions of work and maternity relief","काम की न्यायसंगत और मानवीय दशाओं तथा प्रसूति सहायता का प्रावधान","The State shall provide just and humane working conditions and maternity relief.","राज्य काम की न्यायसंगत और मानवीय दशाएँ तथा प्रसूति सहायता सुनिश्चित करेगा।"],
-["43","Living wage, etc., for workers","श्रमिकों के लिए निर्वाह मजदूरी आदि","The State shall endeavour to secure living wages, decent conditions of life and opportunities for leisure and social and cultural development for workers.","राज्य श्रमिकों के लिए निर्वाह मजदूरी, सम्मानजनक जीवन और सामाजिक तथा सांस्कृतिक विकास के अवसर सुनिश्चित करने का प्रयास करेगा।"],
-["43A","Participation of workers in management of industries","उद्योगों के प्रबंधन में श्रमिकों की भागीदारी","The State shall take steps to secure participation of workers in the management of industrial undertakings.","राज्य उद्योगों के प्रबंधन में श्रमिकों की भागीदारी सुनिश्चित करने के लिए कदम उठाएगा।"],
-["43B","Promotion of co-operative societies","सहकारी समितियों को बढ़ावा","The State shall promote voluntary formation, autonomous functioning, democratic control and professional management of co-operative societies.","राज्य सहकारी समितियों के स्वैच्छिक गठन, स्वायत्त कार्यप्रणाली, लोकतांत्रिक नियंत्रण और पेशेवर प्रबंधन को बढ़ावा देगा।"],
-["44","Uniform civil code for the citizens","नागरिकों के लिए समान नागरिक संहिता","The State shall endeavour to secure a Uniform Civil Code for citizens throughout India.","राज्य पूरे भारत में नागरिकों के लिए समान नागरिक संहिता लागू कराने का प्रयास करेगा।"],
-["45","Provision for early childhood care and education to children below six years","छह वर्ष से कम आयु के बच्चों के लिए प्रारंभिक देखभाल और शिक्षा","The State shall endeavour to provide early childhood care and education for all children until they complete six years of age.","राज्य छह वर्ष की आयु पूरी करने तक सभी बच्चों को प्रारंभिक देखभाल और शिक्षा प्रदान करने का प्रयास करेगा।"],
-["46","Promotion of educational and economic interests of Scheduled Castes, Scheduled Tribes and other weaker sections","अनुसूचित जातियों, अनुसूचित जनजातियों और कमजोर वर्गों के शैक्षिक और आर्थिक हितों की अभिवृद्धि","The State shall promote the educational and economic interests of weaker sections, especially Scheduled Castes and Scheduled Tribes, and protect them from social injustice and exploitation.","राज्य कमजोर वर्गों, विशेषकर अनुसूचित जातियों और अनुसूचित जनजातियों के शैक्षिक और आर्थिक हितों को बढ़ावा देगा तथा उन्हें सामाजिक अन्याय और शोषण से बचाएगा।"],
-["47","Duty of the State to raise the level of nutrition and the standard of living and to improve public health","पोषण स्तर और जीवन स्तर को ऊँचा करने तथा लोक स्वास्थ्य सुधारने का राज्य का कर्तव्य","The State shall raise nutrition levels, improve living standards and public health.","राज्य पोषण स्तर और जीवन स्तर को ऊँचा करेगा तथा सार्वजनिक स्वास्थ्य में सुधार करेगा।"],
-["48","Organisation of agriculture and animal husbandry","कृषि और पशुपालन का संगठन","The State shall organise agriculture and animal husbandry on modern and scientific lines and take steps for preserving and improving breeds.","राज्य कृषि और पशुपालन को आधुनिक और वैज्ञानिक आधार पर संगठित करेगा तथा नस्लों के संरक्षण और सुधार के कदम उठाएगा।"],
-["48A","Protection and improvement of environment and safeguarding of forests and wildlife","पर्यावरण का संरक्षण और सुधार तथा वन और वन्यजीवों की रक्षा","The State shall protect and improve the environment and safeguard forests and wildlife.","राज्य पर्यावरण की रक्षा और सुधार करेगा तथा वनों और वन्यजीवों की सुरक्षा करेगा।"],
-["49","Protection of monuments and places and objects of national importance","राष्ट्रीय महत्व के स्मारकों, स्थानों और वस्तुओं का संरक्षण","The State shall protect monuments, places and objects of national importance.","राज्य राष्ट्रीय महत्व के स्मारकों, स्थानों और वस्तुओं का संरक्षण करेगा।"],
-["50","Separation of judiciary from executive","न्यायपालिका का कार्यपालिका से पृथक्करण","The State shall take steps to separate the judiciary from the executive in public services of the State.","राज्य की लोक सेवाओं में न्यायपालिका को कार्यपालिका से अलग करने के लिए राज्य कदम उठाएगा।"],
-["51","Promotion of international peace and security","अंतरराष्ट्रीय शांति और सुरक्षा की अभिवृद्धि","The State shall promote international peace, respect international law, maintain just relations and encourage settlement of disputes by arbitration.","राज्य अंतरराष्ट्रीय शांति, अंतरराष्ट्रीय कानून के सम्मान, न्यायपूर्ण संबंधों और मध्यस्थता द्वारा विवादों के समाधान को बढ़ावा देगा।"]
-]);
-
-/* PART V – THE UNION – ARTICLES 52–78 */
-
-addArticles(5,"PART V – THE UNION",[
-["52","The President of India","भारत का राष्ट्रपति","There shall be a President of India.","भारत का एक राष्ट्रपति होगा।"],
-["53","Executive power of the Union","संघ की कार्यपालिका शक्ति","The executive power of the Union is vested in the President and is exercised according to the Constitution.","संघ की कार्यपालिका शक्ति राष्ट्रपति में निहित होती है और संविधान के अनुसार प्रयोग की जाती है।"],
-["54","Election of President","राष्ट्रपति का निर्वाचन","The President is elected by an electoral college consisting of specified elected members of Parliament and State Legislative Assemblies.","राष्ट्रपति का निर्वाचन संविधान में निर्धारित निर्वाचित सांसदों और राज्य विधानसभाओं के सदस्यों से बने निर्वाचक मंडल द्वारा होता है।"],
-["55","Manner of election of President","राष्ट्रपति के निर्वाचन की रीति","The election uses proportional representation by means of the single transferable vote and secret ballot.","राष्ट्रपति का निर्वाचन आनुपातिक प्रतिनिधित्व, एकल संक्रमणीय मत और गुप्त मतदान से होता है।"],
-["56","Term of office of President","राष्ट्रपति का कार्यकाल","The President holds office for five years, subject to the Constitution.","राष्ट्रपति संविधान के अधीन पाँच वर्ष तक पद धारण करता है।"],
-["57","Eligibility for re-election","पुनर्निर्वाचन की पात्रता","A person who holds or has held office as President is eligible for re-election, subject to the Constitution.","राष्ट्रपति पद पर वर्तमान या पूर्व में रह चुका व्यक्ति संविधान के अधीन पुनः निर्वाचित हो सकता है।"],
-["58","Qualifications for election as President","राष्ट्रपति निर्वाचित होने की योग्यताएँ","A candidate must be an Indian citizen, at least 35 years old and qualified for election to the Lok Sabha, and must not hold an office of profit.","उम्मीदवार भारत का नागरिक, कम से कम 35 वर्ष का और लोकसभा सदस्य चुने जाने योग्य होना चाहिए तथा लाभ का पद धारण नहीं करना चाहिए।"],
-["59","Conditions of President's office","राष्ट्रपति के पद की शर्तें","Provides conditions relating to the President's office, including restrictions on membership of Parliament or a State Legislature.","राष्ट्रपति के पद की शर्तें बताता है, जिनमें संसद या राज्य विधानमंडल की सदस्यता पर प्रतिबंध शामिल है।"],
-["60","Oath or affirmation by the President","राष्ट्रपति की शपथ या प्रतिज्ञान","The President takes an oath to preserve, protect and defend the Constitution and the law.","राष्ट्रपति संविधान और कानून का संरक्षण, परिरक्षण और बचाव करने की शपथ लेता है।"],
-["61","Procedure for impeachment of the President","राष्ट्रपति पर महाभियोग की प्रक्रिया","The President may be impeached for violation of the Constitution according to the procedure in this Article.","संविधान के उल्लंघन के आधार पर इस अनुच्छेद की प्रक्रिया के अनुसार राष्ट्रपति पर महाभियोग चलाया जा सकता है।"],
-["62","Time of holding election to fill vacancy","राष्ट्रपति पद की रिक्ति भरने के लिए चुनाव का समय","Provides the time for holding an election to fill a vacancy in the office of President.","राष्ट्रपति पद की रिक्ति भरने के लिए चुनाव कराने का समय निर्धारित करता है।"],
-["63","The Vice-President of India","भारत का उपराष्ट्रपति","There shall be a Vice-President of India.","भारत का एक उपराष्ट्रपति होगा।"],
-["64","Vice-President as ex officio Chairman of Council of States","राज्यसभा का पदेन सभापति","The Vice-President is the ex officio Chairman of the Council of States.","उपराष्ट्रपति राज्यसभा का पदेन सभापति होता है।"],
-["65","Vice-President to act as President","राष्ट्रपति के रूप में कार्य करने वाला उपराष्ट्रपति","The Vice-President acts as President when a vacancy occurs or performs the President's functions during specified periods.","राष्ट्रपति पद रिक्त होने या निर्धारित परिस्थितियों में उपराष्ट्रपति राष्ट्रपति के रूप में कार्य करता है।"],
-["66","Election of Vice-President","उपराष्ट्रपति का निर्वाचन","The Vice-President is elected by members of both Houses of Parliament through proportional representation and secret ballot.","उपराष्ट्रपति का निर्वाचन संसद के दोनों सदनों के सदस्यों द्वारा आनुपातिक प्रतिनिधित्व और गुप्त मतदान से होता है।"],
-["67","Term of office of Vice-President","उपराष्ट्रपति का कार्यकाल","The Vice-President holds office for five years and may resign or be removed according to the Constitution.","उपराष्ट्रपति पाँच वर्ष तक पद धारण करता है और संविधान के अनुसार इस्तीफा दे सकता है या हटाया जा सकता है।"],
-["68","Time of holding election to fill vacancy","उपराष्ट्रपति पद की रिक्ति भरने के लिए चुनाव","Provides for the timing of an election to fill a vacancy in the office of Vice-President.","उपराष्ट्रपति पद की रिक्ति भरने के लिए चुनाव का समय निर्धारित करता है।"],
-["69","Oath or affirmation by the Vice-President","उपराष्ट्रपति की शपथ","The Vice-President takes an oath or affirmation before entering office.","उपराष्ट्रपति पद ग्रहण करने से पहले शपथ या प्रतिज्ञान करता है।"],
-["70","Discharge of President's functions in other contingencies","अन्य परिस्थितियों में राष्ट्रपति के कार्यों का निर्वहन","Parliament may make provisions for discharge of the President's functions in contingencies not otherwise provided for.","अन्यथा प्रावधान न की गई परिस्थितियों में संसद राष्ट्रपति के कार्यों के निर्वहन की व्यवस्था कर सकती है।"],
-["71","Matters relating to election of President or Vice-President","राष्ट्रपति और उपराष्ट्रपति के निर्वाचन से संबंधित विषय","Doubts and disputes relating to the election of the President or Vice-President are decided by the Supreme Court.","राष्ट्रपति या उपराष्ट्रपति के निर्वाचन से संबंधित विवादों का निर्णय सर्वोच्च न्यायालय करता है।"],
-["72","Power of President to grant pardons","राष्ट्रपति की क्षमादान शक्ति","The President may grant pardons, reprieves, respites, remissions, suspensions or commutations of sentences in specified cases.","राष्ट्रपति निर्धारित मामलों में क्षमा, दंडविराम, राहत, दंड में छूट, निलंबन या दंड परिवर्तन कर सकता है।"],
-["73","Extent of executive power of the Union","संघ की कार्यपालिका शक्ति का विस्तार","Defines the extent of the executive power of the Union.","संघ की कार्यपालिका शक्ति का विस्तार निर्धारित करता है।"],
-["74","Council of Ministers to aid and advise President","राष्ट्रपति को सहायता और सलाह देने के लिए मंत्रिपरिषद","There shall be a Council of Ministers headed by the Prime Minister to aid and advise the President.","राष्ट्रपति को सहायता और सलाह देने के लिए प्रधानमंत्री के नेतृत्व में मंत्रिपरिषद होगी।"],
-["75","Other provisions as to Ministers","मंत्रियों के संबंध में अन्य प्रावधान","Deals with appointment, tenure, responsibility and other matters relating to Union Ministers.","केंद्रीय मंत्रियों की नियुक्ति, कार्यकाल, उत्तरदायित्व और अन्य विषयों से संबंधित है।"],
-["76","Attorney-General for India","भारत का महान्यायवादी","The President appoints the Attorney-General for India, the chief legal adviser to the Government of India.","राष्ट्रपति भारत के महान्यायवादी की नियुक्ति करता है, जो भारत सरकार का मुख्य कानूनी सलाहकार होता है।"],
-["77","Conduct of business of the Government of India","भारत सरकार के कार्यों का संचालन","Provides for the conduct of business of the Government of India in the name of the President.","भारत सरकार के कार्यों का संचालन राष्ट्रपति के नाम से किए जाने का प्रावधान करता है।"],
-["78","Duties of Prime Minister","प्रधानमंत्री के कर्तव्य","The Prime Minister communicates decisions of the Council of Ministers and furnishes information to the President.","प्रधानमंत्री मंत्रिपरिषद के निर्णयों की जानकारी राष्ट्रपति को देता है और आवश्यक सूचनाएँ उपलब्ध कराता है।"]
-]);
-
-/* END OF CURRENT DATA – ARTICLES 1–78 */
