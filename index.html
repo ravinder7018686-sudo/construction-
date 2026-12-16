@@ -5,196 +5,414 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#14213d">
-<title>Constitution of India</title>
+<meta name="description" content="Indian Constitution in Hindi and English">
+<title>Indian Constitution</title>
+
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f3f5f9;color:#17243b;font-family:Arial,sans-serif}
-header{background:#14213d;color:white;padding:22px 16px;text-align:center}
+body{
+ margin:0;background:#f3f5f9;color:#17243b;
+ font-family:Arial,sans-serif
+}
+header{
+ background:#14213d;color:white;padding:24px 15px;
+ text-align:center
+}
 header h1{font-size:23px;margin:0}
 header p{color:#e6c36f;margin:8px 0 0}
 main{max-width:850px;margin:auto;padding:15px}
 .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
-button,select{padding:11px;border:0;border-radius:8px;background:#14213d;color:white}
+button,select{
+ padding:11px;border:0;border-radius:8px;
+ background:#14213d;color:white;font-size:14px
+}
 button{cursor:pointer}
-button.secondary{background:#d9e0eb;color:#14213d}
-input{width:100%;padding:14px;border:1px solid #ccd3df;border-radius:9px;font-size:16px}
-.panel,.reader,.part-card{background:white;border:1px solid #e3e7ef;border-radius:12px;padding:16px;margin:13px 0}
-.part-label{color:#a47720;font-weight:bold;font-size:12px;text-transform:uppercase}
-.article-number{font-size:30px;font-weight:bold;margin:8px 0;color:#14213d}
-.heading{background:#fff3d6;border-left:5px solid #d6a943;padding:12px;font-weight:bold;font-size:19px}
-.content{line-height:1.85;white-space:pre-wrap;margin-top:15px}
+button:disabled{opacity:.4;cursor:not-allowed}
+.secondary{background:#dce3ed;color:#14213d}
+input{
+ width:100%;padding:14px;border:1px solid #ccd3df;
+ border-radius:9px;font-size:16px;background:white
+}
+.panel,.reader,.part-card{
+ background:white;border:1px solid #e3e7ef;
+ border-radius:12px;padding:16px;margin:13px 0
+}
+.part-label{
+ color:#a47720;font-weight:bold;font-size:12px;
+ text-transform:uppercase
+}
+.article-number{
+ font-size:30px;font-weight:bold;margin:8px 0;color:#14213d
+}
+.heading{
+ background:#fff3d6;border-left:5px solid #d6a943;
+ padding:12px;font-weight:bold;font-size:18px
+}
+.content{line-height:1.85;white-space:pre-wrap;margin-top:12px}
 .content h3{margin-bottom:5px}
 .muted{color:#68758a;font-size:13px}
-.ad-slot{border:1px dashed #abb4c2;background:#fafbfc;text-align:center;padding:17px;color:#68758a;border-radius:9px;margin:15px 0}
+.ad-slot{
+ border:1px dashed #abb4c2;background:#fafbfc;
+ text-align:center;padding:17px;color:#68758a;
+ border-radius:9px;margin:15px 0
+}
 #partsList{display:grid;grid-template-columns:1fr;gap:8px}
 .part-card{margin:0}
 .part-card h3{margin:0 0 7px;font-size:16px}
 .part-card p{margin:0;color:#68758a;font-size:13px}
+.part-card button{margin-top:12px}
 .hidden{display:none!important}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.nav button{flex:1}
 footer{text-align:center;padding:25px;color:#68758a;font-size:12px}
+.result-card{
+ background:white;border:1px solid #e3e7ef;
+ border-radius:10px;padding:13px;margin:8px 0
+}
+.result-card button{margin-top:8px}
 </style>
 </head>
+
 <body>
+
 <header>
- <h1>THE CONSTITUTION OF INDIA</h1>
- <p>भारत का संविधान | English · हिंदी</p>
+<h1>THE CONSTITUTION OF INDIA</h1>
+<p>भारत का संविधान | English · हिंदी</p>
 </header>
 
 <main>
- <div class="toolbar">
-  <button onclick="setLanguage('en')" id="enBtn">English</button>
-  <button onclick="setLanguage('hi')" id="hiBtn" class="secondary">हिन्दी</button>
-  <button onclick="showBookmarks()" class="secondary" id="bookmarkBtn">★ Bookmarks</button>
-  <button onclick="showHome()" class="secondary" id="homeBtn">Home</button>
- </div>
 
- <input id="search" placeholder="Search Article number or title..." oninput="searchArticles()">
+<div class="toolbar">
+<button id="enBtn" onclick="setLanguage('en')">English</button>
+<button id="hiBtn" class="secondary" onclick="setLanguage('hi')">हिन्दी</button>
+<button class="secondary" onclick="showBookmarks()">★ Bookmarks</button>
+<button class="secondary" onclick="showHome()">Home</button>
+</div>
 
- <section id="homeView">
-  <h2 id="indexHeading">Constitution Index</h2>
-  <div class="ad-slot">Advertisement space</div>
-  <div id="partsList"></div>
-  <h3>Other Constitutional Materials</h3>
-  <div class="panel">
-   <b>12 Schedules</b>
-   <p class="muted">Schedule index to be added with verified text.</p>
-  </div>
-  <div class="panel">
-   <b>Constitutional Amendments</b>
-   <p class="muted">Amendment index to be added with verified details.</p>
-  </div>
- </section>
+<input
+ id="search"
+ type="search"
+ placeholder="Search Article number or title..."
+ oninput="searchArticles()"
+>
 
- <section id="readerView" class="hidden">
-  <div class="reader">
-   <div class="part-label" id="partLabel"></div>
-   <div class="article-number" id="articleNumber"></div>
-   <div class="heading" id="articleHeading"></div>
-   <div class="content">
-    <h3>English</h3>
-    <div id="englishText"></div>
-    <h3>हिन्दी</h3>
-    <div id="hindiText"></div>
-   </div>
-   <div class="ad-slot">Advertisement space</div>
-   <div class="toolbar">
-    <button onclick="previousArticle()" class="secondary" id="previousBtn">← Previous</button>
-    <button onclick="toggleBookmark()" class="secondary" id="saveBtn">☆ Bookmark</button>
-    <button onclick="nextArticle()" id="nextBtn">Next →</button>
-   </div>
-   <p class="muted" id="position"></p>
-  </div>
- </section>
- <p class="muted">Educational reading tool. Verify legal wording with the latest official publication before relying on it.</p>
+<section id="homeView">
+
+<h2 id="indexHeading">Constitution Index</h2>
+
+<div class="ad-slot">Advertisement Space</div>
+
+<div id="searchResults"></div>
+
+<div id="partsList"></div>
+
+<div class="panel">
+<b>12 Schedules</b>
+<p class="muted">Schedule index will be added in a future update.</p>
+</div>
+
+<div class="panel">
+<b>Constitutional Amendments</b>
+<p class="muted">Amendment index will be added in a future update.</p>
+</div>
+
+</section>
+
+<section id="readerView" class="hidden">
+
+<div class="reader">
+
+<div class="part-label" id="partLabel"></div>
+
+<div class="article-number" id="articleNumber"></div>
+
+<div class="heading" id="articleHeading"></div>
+
+<div class="content">
+<h3>English</h3>
+<div id="englishText"></div>
+
+<h3>हिन्दी</h3>
+<div id="hindiText"></div>
+</div>
+
+<div class="ad-slot">Advertisement Space</div>
+
+<div class="nav">
+<button class="secondary" id="previousBtn"
+onclick="previousArticle()">← Previous</button>
+
+<button class="secondary" id="saveBtn"
+onclick="toggleBookmark()">☆ Bookmark</button>
+
+<button id="nextBtn"
+onclick="nextArticle()">Next →</button>
+</div>
+
+<p class="muted" id="position"></p>
+
+</div>
+</section>
+
+<p class="muted">
+Educational reading material. Refer to the latest official Constitution
+for authoritative legal wording.
+</p>
+
 </main>
 
-<footer>Constitution of India · Hindi and English</footer>
+<footer>
+Indian Constitution Learning App · English and Hindi
+</footer>
 
 <script src="constitution-data.js"></script>
+
 <script>
 let currentIndex=0;
 let currentList=[];
-let language='en';
-let bookmarks=JSON.parse(localStorage.getItem('constitutionBookmarks')||'[]');
+let language="en";
+let currentMode="home";
+
+let bookmarks=JSON.parse(
+ localStorage.getItem("constitutionBookmarks")||"[]"
+);
 
 function getArticles(){
- return Array.isArray(window.CONSTITUTION_ARTICLES)?window.CONSTITUTION_ARTICLES:[];
+ return Array.isArray(window.CONSTITUTION_ARTICLES)
+ ?window.CONSTITUTION_ARTICLES:[];
 }
+
 function getParts(){
- return Array.isArray(window.CONSTITUTION_PARTS)?window.CONSTITUTION_PARTS:[];
+ return Array.isArray(window.CONSTITUTION_PARTS)
+ ?window.CONSTITUTION_PARTS:[];
 }
+
 function showHome(){
- document.getElementById('homeView').classList.remove('hidden');
- document.getElementById('readerView').classList.add('hidden');
- document.getElementById('search').value='';
+ currentMode="home";
+
+ document.getElementById("homeView").classList.remove("hidden");
+ document.getElementById("readerView").classList.add("hidden");
+
+ document.getElementById("search").value="";
+ document.getElementById("searchResults").innerHTML="";
  renderParts();
+
+ window.scrollTo({top:0,behavior:"smooth"});
 }
+
 function renderParts(){
- const box=document.getElementById('partsList');
- box.innerHTML='';
+ const box=document.getElementById("partsList");
+ box.innerHTML="";
+
  getParts().forEach(part=>{
-  const card=document.createElement('div');
-  card.className='part-card';
-  const h=document.createElement('h3');
-  h.textContent=language==='hi'?part.hi:part.en;
-  const p=document.createElement('p');
+  const card=document.createElement("div");
+  card.className="part-card";
+
+  const h=document.createElement("h3");
+  h.textContent=language==="hi"?part.hi:part.en;
+
+  const p=document.createElement("p");
   p.textContent=part.range;
-  const b=document.createElement('button');
-  b.className='secondary';
-  b.style.marginTop='10px';
-  b.textContent=language==='hi'?'लेख पढ़ें':'Browse Articles';
+
+  const b=document.createElement("button");
+  b.textContent=language==="hi"?"लेख पढ़ें":"Browse Articles";
+
   b.onclick=()=>openPart(part.id);
+
   card.append(h,p,b);
   box.append(card);
  });
 }
+
 function openPart(partId){
- currentList=getArticles().filter(a=>a.partId===partId);
+ currentMode="part";
+
+ currentList=getArticles().filter(
+  a=>String(a.partId)===String(partId)
+ );
+
  if(!currentList.length){
-  alert('Articles for this Part have not been added yet.');
+  alert("Articles for this Part have not been added yet.");
   return;
  }
+
  currentIndex=0;
- document.getElementById('homeView').classList.add('hidden');
- document.getElementById('readerView').classList.remove('hidden');
+
+ document.getElementById("homeView").classList.add("hidden");
+ document.getElementById("readerView").classList.remove("hidden");
+
  displayArticle();
 }
+
 function displayArticle(){
  const a=currentList[currentIndex];
- document.getElementById('partLabel').textContent=a.partName;
- document.getElementById('articleNumber').textContent='Article '+a.number;
- document.getElementById('articleHeading').textContent=language==='hi'?a.headingHi:a.headingEn;
- document.getElementById('englishText').textContent=a.english;
- document.getElementById('hindiText').textContent=a.hindi;
- document.getElementById('position').textContent=(currentIndex+1)+' / '+currentList.length;
- document.getElementById('previousBtn').disabled=currentIndex===0;
- document.getElementById('nextBtn').disabled=currentIndex===currentList.length-1;
- document.getElementById('saveBtn').textContent=bookmarks.includes(a.number)?'★ Saved':'☆ Bookmark';
- window.scrollTo({top:0,behavior:'smooth'});
+ if(!a)return;
+
+ document.getElementById("partLabel").textContent=a.partName;
+
+ document.getElementById("articleNumber").textContent=
+ "Article "+a.number;
+
+ document.getElementById("articleHeading").textContent=
+ language==="hi"?a.headingHi:a.headingEn;
+
+ document.getElementById("englishText").textContent=a.english;
+ document.getElementById("hindiText").textContent=a.hindi;
+
+ document.getElementById("position").textContent=
+ (currentIndex+1)+" / "+currentList.length;
+
+ document.getElementById("previousBtn").disabled=
+ currentIndex===0;
+
+ document.getElementById("nextBtn").disabled=
+ currentIndex===currentList.length-1;
+
+ const key=String(a.partId)+":"+String(a.number);
+
+ document.getElementById("saveBtn").textContent=
+ bookmarks.includes(key)?"★ Saved":"☆ Bookmark";
+
+ window.scrollTo({top:0,behavior:"smooth"});
 }
-function nextArticle(){if(currentIndex<currentList.length-1){currentIndex++;displayArticle()}}
-function previousArticle(){if(currentIndex>0){currentIndex--;displayArticle()}}
+
+function nextArticle(){
+ if(currentIndex<currentList.length-1){
+  currentIndex++;
+  displayArticle();
+ }
+}
+
+function previousArticle(){
+ if(currentIndex>0){
+  currentIndex--;
+  displayArticle();
+ }
+}
+
 function toggleBookmark(){
- const number=currentList[currentIndex].number;
- bookmarks=bookmarks.includes(number)?bookmarks.filter(x=>x!==number):[...bookmarks,number];
- localStorage.setItem('constitutionBookmarks',JSON.stringify(bookmarks));
+ const a=currentList[currentIndex];
+ if(!a)return;
+
+ const key=String(a.partId)+":"+String(a.number);
+
+ if(bookmarks.includes(key)){
+  bookmarks=bookmarks.filter(x=>x!==key);
+ }else{
+  bookmarks.push(key);
+ }
+
+ localStorage.setItem(
+  "constitutionBookmarks",
+  JSON.stringify(bookmarks)
+ );
+
  displayArticle();
 }
+
 function showBookmarks(){
- currentList=getArticles().filter(a=>bookmarks.includes(a.number));
- if(!currentList.length){alert('No saved Articles yet.');return}
+ currentMode="bookmarks";
+
+ currentList=getArticles().filter(a=>
+  bookmarks.includes(String(a.partId)+":"+String(a.number))
+ );
+
+ if(!currentList.length){
+  alert("No saved Articles yet.");
+  return;
+ }
+
  currentIndex=0;
- document.getElementById('homeView').classList.add('hidden');
- document.getElementById('readerView').classList.remove('hidden');
+
+ document.getElementById("homeView").classList.add("hidden");
+ document.getElementById("readerView").classList.remove("hidden");
+
  displayArticle();
 }
+
 function setLanguage(lang){
  language=lang;
- document.getElementById('enBtn').className=lang==='en'?'':'secondary';
- document.getElementById('hiBtn').className=lang==='hi'?'':'secondary';
- if(!document.getElementById('readerView').classList.contains('hidden'))displayArticle();
- else renderParts();
+
+ document.getElementById("enBtn").className=
+ lang==="en"?"":"secondary";
+
+ document.getElementById("hiBtn").className=
+ lang==="hi"?"":"secondary";
+
+ if(!document.getElementById("readerView").classList.contains("hidden")){
+  displayArticle();
+ }else{
+  renderParts();
+  searchArticles();
+ }
 }
+
 function searchArticles(){
- const q=document.getElementById('search').value.toLowerCase().trim();
- const box=document.getElementById('partsList');
- box.innerHTML='';
- getParts().filter(p=>(p.en+' '+p.hi+' '+p.range).toLowerCase().includes(q))
- .forEach(part=>{
-  const card=document.createElement('div');
-  card.className='part-card';
-  const h=document.createElement('h3');h.textContent=language==='hi'?part.hi:part.en;
-  const p=document.createElement('p');p.textContent=part.range;
-  const b=document.createElement('button');b.textContent='Open';b.onclick=()=>openPart(part.id);
-  card.append(h,p,b);box.append(card);
+ const q=document.getElementById("search").value
+ .toLowerCase().trim();
+
+ const results=document.getElementById("searchResults");
+ const parts=document.getElementById("partsList");
+
+ results.innerHTML="";
+
+ if(!q){
+  parts.classList.remove("hidden");
+  return;
+ }
+
+ parts.classList.add("hidden");
+
+ const matches=getArticles().filter(a=>
+  String(a.number).toLowerCase().includes(q)||
+  a.headingEn.toLowerCase().includes(q)||
+  a.headingHi.toLowerCase().includes(q)||
+  a.english.toLowerCase().includes(q)||
+  a.hindi.toLowerCase().includes(q)
+ );
+
+ if(!matches.length){
+  results.textContent="No matching Articles found.";
+  return;
+ }
+
+ matches.forEach(a=>{
+  const card=document.createElement("div");
+  card.className="result-card";
+
+  const title=document.createElement("b");
+  title.textContent="Article "+a.number+" – "+
+   (language==="hi"?a.headingHi:a.headingEn);
+
+  const p=document.createElement("p");
+  p.className="muted";
+  p.textContent=a.partName;
+
+  const b=document.createElement("button");
+  b.textContent=language==="hi"?"खोलें":"Open Article";
+
+  b.onclick=()=>{
+   currentMode="search";
+   currentList=getArticles().filter(
+    x=>String(x.partId)===String(a.partId)
+   );
+   currentIndex=currentList.findIndex(
+    x=>String(x.number)===String(a.number)
+   );
+
+   document.getElementById("homeView").classList.add("hidden");
+   document.getElementById("readerView").classList.remove("hidden");
+
+   displayArticle();
+  };
+
+  card.append(title,p,b);
+  results.append(card);
  });
 }
+
 renderParts();
 </script>
 
 </body>
 </html>
-<a href="part3.html" class="part-card">
-  Part III – Fundamental Rights
-  <span>Articles 12–35</span>
-</a>
