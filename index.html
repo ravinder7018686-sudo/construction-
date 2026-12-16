@@ -3,371 +3,193 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#14213d">
-<meta name="description" content="Read the Constitution of India in Hindi and English.">
 <title>Constitution of India</title>
-
 <style>
 *{box-sizing:border-box}
-body{
- margin:0;
- font-family:Arial,sans-serif;
- background:#f4f6fa;
- color:#17243b;
-}
-header{
- background:#14213d;
- color:white;
- padding:25px 18px;
- text-align:center;
-}
-header h1{margin:0;font-size:25px}
-header p{color:#e8c778;margin:10px 0 0}
-.container{
- max-width:850px;
- margin:auto;
- padding:16px;
-}
-.language{
- display:flex;
- justify-content:center;
- gap:10px;
- margin:15px 0;
-}
-button{
- border:0;
- padding:11px 18px;
- border-radius:8px;
- background:#d6a943;
- color:#14213d;
- font-weight:bold;
- cursor:pointer;
-}
-button.active{background:#14213d;color:white}
-.search{
- width:100%;
- padding:14px;
- border:1px solid #ccd2dc;
- border-radius:10px;
- font-size:16px;
- margin:10px 0 20px;
-}
-.section-title{
- margin:25px 0 12px;
- border-left:4px solid #d6a943;
- padding-left:10px;
-}
-.card{
- background:white;
- border-radius:12px;
- padding:17px;
- margin:12px 0;
- box-shadow:0 3px 12px #0000000d;
- border:1px solid #e5e8ef;
-}
-.card h3{margin:0 0 8px}
-.card p{color:#657086;margin:5px 0 13px}
-.card a{
- display:inline-block;
- text-decoration:none;
- background:#14213d;
- color:white;
- padding:10px 16px;
- border-radius:7px;
- font-size:14px;
-}
-.card.disabled{opacity:.65}
-.card.disabled button{background:#dfe3ea}
-.notice{
- background:#fff4d9;
- border-left:4px solid #d6a943;
- padding:13px;
- border-radius:7px;
- font-size:14px;
- line-height:1.6;
-}
-footer{
- text-align:center;
- color:#7b8494;
- padding:25px 10px;
- font-size:13px;
-}
-.hidden{display:none}
+body{margin:0;background:#f3f5f9;color:#17243b;font-family:Arial,sans-serif}
+header{background:#14213d;color:white;padding:22px 16px;text-align:center}
+header h1{font-size:23px;margin:0}
+header p{color:#e6c36f;margin:8px 0 0}
+main{max-width:850px;margin:auto;padding:15px}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+button,select{padding:11px;border:0;border-radius:8px;background:#14213d;color:white}
+button{cursor:pointer}
+button.secondary{background:#d9e0eb;color:#14213d}
+input{width:100%;padding:14px;border:1px solid #ccd3df;border-radius:9px;font-size:16px}
+.panel,.reader,.part-card{background:white;border:1px solid #e3e7ef;border-radius:12px;padding:16px;margin:13px 0}
+.part-label{color:#a47720;font-weight:bold;font-size:12px;text-transform:uppercase}
+.article-number{font-size:30px;font-weight:bold;margin:8px 0;color:#14213d}
+.heading{background:#fff3d6;border-left:5px solid #d6a943;padding:12px;font-weight:bold;font-size:19px}
+.content{line-height:1.85;white-space:pre-wrap;margin-top:15px}
+.content h3{margin-bottom:5px}
+.muted{color:#68758a;font-size:13px}
+.ad-slot{border:1px dashed #abb4c2;background:#fafbfc;text-align:center;padding:17px;color:#68758a;border-radius:9px;margin:15px 0}
+#partsList{display:grid;grid-template-columns:1fr;gap:8px}
+.part-card{margin:0}
+.part-card h3{margin:0 0 7px;font-size:16px}
+.part-card p{margin:0;color:#68758a;font-size:13px}
+.hidden{display:none!important}
+footer{text-align:center;padding:25px;color:#68758a;font-size:12px}
 </style>
 </head>
-
 <body>
-
 <header>
- <h1>CONSTITUTION OF INDIA</h1>
- <p id="subtitle">The Supreme Law of India</p>
+ <h1>THE CONSTITUTION OF INDIA</h1>
+ <p>भारत का संविधान | English · हिंदी</p>
 </header>
 
-<div class="container">
-
- <div class="language">
-  <button id="englishBtn" class="active" onclick="setLanguage('en')">English</button>
-  <button id="hindiBtn" onclick="setLanguage('hi')">हिन्दी</button>
+<main>
+ <div class="toolbar">
+  <button onclick="setLanguage('en')" id="enBtn">English</button>
+  <button onclick="setLanguage('hi')" id="hiBtn" class="secondary">हिन्दी</button>
+  <button onclick="showBookmarks()" class="secondary" id="bookmarkBtn">★ Bookmarks</button>
+  <button onclick="showHome()" class="secondary" id="homeBtn">Home</button>
  </div>
 
- <input
-  class="search"
-  type="search"
-  id="search"
-  placeholder="Search Constitution Parts..."
-  oninput="searchParts()"
- >
+ <input id="search" placeholder="Search Article number or title..." oninput="searchArticles()">
 
- <h2 class="section-title" id="indexTitle">Constitution Index</h2>
-
- <div class="notice" id="notice">
-  Read the Constitution of India Part-wise in English and Hindi.
-  Select a Part below to start reading.
- </div>
-
- <h3 class="section-title" id="partTitle">Parts of the Constitution</h3>
-
- <div id="partsList">
-
-  <div class="card" data-search="part 1 union territory संघ राज्य क्षेत्र">
-   <h3>Part I – The Union and its Territory</h3>
-   <p>Articles 1–4</p>
-   <a href="part1.html" id="readPart1">Read Articles</a>
+ <section id="homeView">
+  <h2 id="indexHeading">Constitution Index</h2>
+  <div class="ad-slot">Advertisement space</div>
+  <div id="partsList"></div>
+  <h3>Other Constitutional Materials</h3>
+  <div class="panel">
+   <b>12 Schedules</b>
+   <p class="muted">Schedule index to be added with verified text.</p>
   </div>
-
-  <div class="card disabled" data-search="part 2 citizenship नागरिकता">
-   <h3>Part II – Citizenship</h3>
-   <p>Articles 5–11</p>
-   <button disabled>Coming Soon</button>
+  <div class="panel">
+   <b>Constitutional Amendments</b>
+   <p class="muted">Amendment index to be added with verified details.</p>
   </div>
+ </section>
 
-  <div class="card disabled" data-search="part 3 fundamental rights मौलिक अधिकार">
-   <h3>Part III – Fundamental Rights</h3>
-   <p>Articles 12–35</p>
-   <button disabled>Coming Soon</button>
+ <section id="readerView" class="hidden">
+  <div class="reader">
+   <div class="part-label" id="partLabel"></div>
+   <div class="article-number" id="articleNumber"></div>
+   <div class="heading" id="articleHeading"></div>
+   <div class="content">
+    <h3>English</h3>
+    <div id="englishText"></div>
+    <h3>हिन्दी</h3>
+    <div id="hindiText"></div>
+   </div>
+   <div class="ad-slot">Advertisement space</div>
+   <div class="toolbar">
+    <button onclick="previousArticle()" class="secondary" id="previousBtn">← Previous</button>
+    <button onclick="toggleBookmark()" class="secondary" id="saveBtn">☆ Bookmark</button>
+    <button onclick="nextArticle()" id="nextBtn">Next →</button>
+   </div>
+   <p class="muted" id="position"></p>
   </div>
+ </section>
+ <p class="muted">Educational reading tool. Verify legal wording with the latest official publication before relying on it.</p>
+</main>
 
-  <div class="card disabled" data-search="part 4 directive principles नीति निर्देशक तत्व">
-   <h3>Part IV – Directive Principles of State Policy</h3>
-   <p>Articles 36–51</p>
-   <button disabled>Coming Soon</button>
-  </div>
+<footer>Constitution of India · Hindi and English</footer>
 
-  <div class="card disabled" data-search="part 4a fundamental duties मौलिक कर्तव्य">
-   <h3>Part IVA – Fundamental Duties</h3>
-   <p>Article 51A</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 5 union संघ">
-   <h3>Part V – The Union</h3>
-   <p>Articles 52–151</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 6 states राज्य">
-   <h3>Part VI – The States</h3>
-   <p>Articles 152–237</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 7 repealed निरस्त">
-   <h3>Part VII – Repealed</h3>
-   <p>Article 238 (omitted)</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 8 union territories केंद्र शासित प्रदेश">
-   <h3>Part VIII – Union Territories</h3>
-   <p>Articles 239–242</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 9 panchayats पंचायत">
-   <h3>Part IX – The Panchayats</h3>
-   <p>Articles 243–243O</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 9a municipalities नगरपालिकाएं">
-   <h3>Part IXA – The Municipalities</h3>
-   <p>Articles 243P–243ZG</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 9b cooperative societies सहकारी समितियां">
-   <h3>Part IXB – Co-operative Societies</h3>
-   <p>Articles 243ZH–243ZT</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 10 scheduled tribal areas अनुसूचित क्षेत्र">
-   <h3>Part X – Scheduled and Tribal Areas</h3>
-   <p>Articles 244–244A</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 11 relations union states संघ राज्य संबंध">
-   <h3>Part XI – Relations between Union and States</h3>
-   <p>Articles 245–263</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 12 finance property contracts वित्त">
-   <h3>Part XII – Finance, Property, Contracts and Suits</h3>
-   <p>Articles 264–300A</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 13 trade commerce व्यापार">
-   <h3>Part XIII – Trade, Commerce and Intercourse</h3>
-   <p>Articles 301–307</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 14 services सेवाएं">
-   <h3>Part XIV – Services under Union and States</h3>
-   <p>Articles 308–323</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 14a tribunals अधिकरण">
-   <h3>Part XIVA – Tribunals</h3>
-   <p>Articles 323A–323B</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 15 elections चुनाव">
-   <h3>Part XV – Elections</h3>
-   <p>Articles 324–329A</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 16 special provisions वर्ग">
-   <h3>Part XVI – Special Provisions Relating to Certain Classes</h3>
-   <p>Articles 330–342A</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 17 official language राजभाषा">
-   <h3>Part XVII – Official Language</h3>
-   <p>Articles 343–351</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 18 emergency आपातकाल">
-   <h3>Part XVIII – Emergency Provisions</h3>
-   <p>Articles 352–360</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 19 miscellaneous विविध">
-   <h3>Part XIX – Miscellaneous</h3>
-   <p>Articles 361–367</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 20 amendment संशोधन">
-   <h3>Part XX – Amendment of the Constitution</h3>
-   <p>Article 368</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 21 temporary transitional special अस्थायी">
-   <h3>Part XXI – Temporary, Transitional and Special Provisions</h3>
-   <p>Articles 369–392</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
-  <div class="card disabled" data-search="part 22 short title commencement हिंदी">
-   <h3>Part XXII – Short Title, Commencement and Repeals</h3>
-   <p>Articles 393–395</p>
-   <button disabled>Coming Soon</button>
-  </div>
-
- </div>
-
- <h3 class="section-title" id="otherTitle">Other Constitutional Materials</h3>
-
- <div class="card">
-  <h3 id="scheduleTitle">Schedules</h3>
-  <p id="scheduleDesc">The Constitution contains 12 Schedules.</p>
- </div>
-
- <div class="card">
-  <h3 id="amendTitle">Constitutional Amendments</h3>
-  <p id="amendDesc">Explore amendments to the Constitution.</p>
- </div>
-
- <div class="notice">
-  <b>Note:</b> This app is an educational reading project.
-  Always verify legal wording with the latest official Constitution of India.
- </div>
-
-</div>
-
-<footer>
- Constitution of India | Hindi & English
-</footer>
-
+<script src="constitution-data.js"></script>
 <script>
-let language = "en";
+let currentIndex=0;
+let currentList=[];
+let language='en';
+let bookmarks=JSON.parse(localStorage.getItem('constitutionBookmarks')||'[]');
 
-function setLanguage(lang){
- language = lang;
-
- document.getElementById("englishBtn").classList.toggle("active",lang==="en");
- document.getElementById("hindiBtn").classList.toggle("active",lang==="hi");
-
- const translations = {
-  en:{
-   subtitle:"The Supreme Law of India",
-   index:"Constitution Index",
-   notice:"Read the Constitution of India Part-wise in English and Hindi. Select a Part below to start reading.",
-   parts:"Parts of the Constitution",
-   other:"Other Constitutional Materials",
-   schedules:"Schedules",
-   scheduleDesc:"The Constitution contains 12 Schedules.",
-   amend:"Constitutional Amendments",
-   amendDesc:"Explore amendments to the Constitution.",
-   search:"Search Constitution Parts..."
-  },
-  hi:{
-   subtitle:"भारत का सर्वोच्च कानून",
-   index:"संविधान अनुक्रमणिका",
-   notice:"भारत का संविधान हिंदी और अंग्रेजी में भागों के अनुसार पढ़ें। पढ़ना शुरू करने के लिए नीचे कोई भाग चुनें।",
-   parts:"संविधान के भाग",
-   other:"अन्य संवैधानिक सामग्री",
-   schedules:"अनुसूचियां",
-   scheduleDesc:"संविधान में 12 अनुसूचियां हैं।",
-   amend:"संवैधानिक संशोधन",
-   amendDesc:"संविधान के संशोधनों के बारे में पढ़ें।",
-   search:"संविधान के भाग खोजें..."
-  }
- };
-
- let t=translations[lang];
- document.getElementById("subtitle").textContent=t.subtitle;
- document.getElementById("indexTitle").textContent=t.index;
- document.getElementById("notice").textContent=t.notice;
- document.getElementById("partTitle").textContent=t.parts;
- document.getElementById("otherTitle").textContent=t.other;
- document.getElementById("scheduleTitle").textContent=t.schedules;
- document.getElementById("scheduleDesc").textContent=t.scheduleDesc;
- document.getElementById("amendTitle").textContent=t.amend;
- document.getElementById("amendDesc").textContent=t.amendDesc;
- document.getElementById("search").placeholder=t.search;
+function getArticles(){
+ return Array.isArray(window.CONSTITUTION_ARTICLES)?window.CONSTITUTION_ARTICLES:[];
 }
-
-function searchParts(){
- let query=document.getElementById("search").value.toLowerCase();
- document.querySelectorAll("#partsList .card").forEach(card=>{
-  let content=(card.innerText+" "+card.dataset.search).toLowerCase();
-  card.style.display=content.includes(query)?"block":"none";
+function getParts(){
+ return Array.isArray(window.CONSTITUTION_PARTS)?window.CONSTITUTION_PARTS:[];
+}
+function showHome(){
+ document.getElementById('homeView').classList.remove('hidden');
+ document.getElementById('readerView').classList.add('hidden');
+ document.getElementById('search').value='';
+ renderParts();
+}
+function renderParts(){
+ const box=document.getElementById('partsList');
+ box.innerHTML='';
+ getParts().forEach(part=>{
+  const card=document.createElement('div');
+  card.className='part-card';
+  const h=document.createElement('h3');
+  h.textContent=language==='hi'?part.hi:part.en;
+  const p=document.createElement('p');
+  p.textContent=part.range;
+  const b=document.createElement('button');
+  b.className='secondary';
+  b.style.marginTop='10px';
+  b.textContent=language==='hi'?'लेख पढ़ें':'Browse Articles';
+  b.onclick=()=>openPart(part.id);
+  card.append(h,p,b);
+  box.append(card);
  });
 }
+function openPart(partId){
+ currentList=getArticles().filter(a=>a.partId===partId);
+ if(!currentList.length){
+  alert('Articles for this Part have not been added yet.');
+  return;
+ }
+ currentIndex=0;
+ document.getElementById('homeView').classList.add('hidden');
+ document.getElementById('readerView').classList.remove('hidden');
+ displayArticle();
+}
+function displayArticle(){
+ const a=currentList[currentIndex];
+ document.getElementById('partLabel').textContent=a.partName;
+ document.getElementById('articleNumber').textContent='Article '+a.number;
+ document.getElementById('articleHeading').textContent=language==='hi'?a.headingHi:a.headingEn;
+ document.getElementById('englishText').textContent=a.english;
+ document.getElementById('hindiText').textContent=a.hindi;
+ document.getElementById('position').textContent=(currentIndex+1)+' / '+currentList.length;
+ document.getElementById('previousBtn').disabled=currentIndex===0;
+ document.getElementById('nextBtn').disabled=currentIndex===currentList.length-1;
+ document.getElementById('saveBtn').textContent=bookmarks.includes(a.number)?'★ Saved':'☆ Bookmark';
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+function nextArticle(){if(currentIndex<currentList.length-1){currentIndex++;displayArticle()}}
+function previousArticle(){if(currentIndex>0){currentIndex--;displayArticle()}}
+function toggleBookmark(){
+ const number=currentList[currentIndex].number;
+ bookmarks=bookmarks.includes(number)?bookmarks.filter(x=>x!==number):[...bookmarks,number];
+ localStorage.setItem('constitutionBookmarks',JSON.stringify(bookmarks));
+ displayArticle();
+}
+function showBookmarks(){
+ currentList=getArticles().filter(a=>bookmarks.includes(a.number));
+ if(!currentList.length){alert('No saved Articles yet.');return}
+ currentIndex=0;
+ document.getElementById('homeView').classList.add('hidden');
+ document.getElementById('readerView').classList.remove('hidden');
+ displayArticle();
+}
+function setLanguage(lang){
+ language=lang;
+ document.getElementById('enBtn').className=lang==='en'?'':'secondary';
+ document.getElementById('hiBtn').className=lang==='hi'?'':'secondary';
+ if(!document.getElementById('readerView').classList.contains('hidden'))displayArticle();
+ else renderParts();
+}
+function searchArticles(){
+ const q=document.getElementById('search').value.toLowerCase().trim();
+ const box=document.getElementById('partsList');
+ box.innerHTML='';
+ getParts().filter(p=>(p.en+' '+p.hi+' '+p.range).toLowerCase().includes(q))
+ .forEach(part=>{
+  const card=document.createElement('div');
+  card.className='part-card';
+  const h=document.createElement('h3');h.textContent=language==='hi'?part.hi:part.en;
+  const p=document.createElement('p');p.textContent=part.range;
+  const b=document.createElement('button');b.textContent='Open';b.onclick=()=>openPart(part.id);
+  card.append(h,p,b);box.append(card);
+ });
+}
+renderParts();
 </script>
-
 </body>
 </html>
