@@ -5,34 +5,136 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#14213d">
+<meta name="description" content="Fundamental Rights of Indian Constitution in Hindi and English">
 <title>Fundamental Rights – India</title>
+
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon.svg">
 
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f2f4f8;color:#172033;font-family:Arial,sans-serif}
-header{background:#14213d;color:white;padding:18px;text-align:center}
+body{
+ margin:0;
+ background:#f2f4f8;
+ color:#172033;
+ font-family:Arial,sans-serif;
+}
+header{
+ background:#14213d;
+ color:white;
+ padding:20px 15px;
+ text-align:center;
+}
 header h2{margin:0}
-nav{display:flex;gap:8px;padding:12px;background:white;position:sticky;top:0;z-index:5}
-nav button{flex:1;border:0;padding:12px;border-radius:9px;background:#e8edf5;font-weight:bold}
-nav button.active{background:#14213d;color:white}
-.container{padding:14px;max-width:700px;margin:auto}
-input{width:100%;padding:13px;border:1px solid #ccd2dc;border-radius:9px;margin-bottom:12px;font-size:16px}
-.card{background:white;padding:16px;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 7px #0000000c}
-.card h3{margin:0 0 8px;color:#14213d}
+header p{margin:7px 0 0;color:#dce4f3}
+nav{
+ display:flex;
+ gap:8px;
+ padding:12px;
+ background:white;
+ position:sticky;
+ top:0;
+ z-index:5;
+ box-shadow:0 2px 6px #0001;
+}
+nav button{
+ flex:1;
+ border:0;
+ padding:12px 5px;
+ border-radius:9px;
+ background:#e8edf5;
+ font-weight:bold;
+}
+nav button.active{
+ background:#14213d;
+ color:white;
+}
+.container{
+ padding:14px;
+ max-width:700px;
+ margin:auto;
+}
+input{
+ width:100%;
+ padding:14px;
+ border:1px solid #ccd2dc;
+ border-radius:10px;
+ margin-bottom:12px;
+ font-size:16px;
+}
+.card{
+ background:white;
+ padding:17px;
+ border-radius:13px;
+ margin-bottom:13px;
+ box-shadow:0 2px 7px #0000000c;
+}
+.card h3{color:#14213d}
 .small{color:#687386;font-size:13px}
-button{cursor:pointer}
-.article-btn{width:100%;text-align:left;border:0;background:white;padding:16px;border-radius:12px;margin-bottom:10px;box-shadow:0 2px 7px #0000000c}
+.hidden{display:none!important}
+.article-btn{
+ width:100%;
+ text-align:left;
+ border:0;
+ background:white;
+ padding:17px;
+ border-radius:12px;
+ margin-bottom:10px;
+ box-shadow:0 2px 7px #0000000c;
+ font-size:15px;
+}
 .article-btn strong{color:#bd8b27}
-.hidden{display:none}
-.action{background:#14213d;color:white;border:0;padding:12px 16px;border-radius:9px;font-weight:bold}
-.option{display:block;width:100%;padding:13px;margin:9px 0;border:1px solid #ccd2dc;border-radius:9px;background:white;text-align:left;font-size:15px}
+.action{
+ background:#14213d;
+ color:white;
+ border:0;
+ padding:12px 16px;
+ border-radius:9px;
+ font-weight:bold;
+}
+.option{
+ display:block;
+ width:100%;
+ padding:14px;
+ margin:9px 0;
+ border:1px solid #ccd2dc;
+ border-radius:9px;
+ background:white;
+ text-align:left;
+ font-size:15px;
+}
 .option:disabled{opacity:1}
 .correct{background:#d8f5df;border-color:#219653}
 .wrong{background:#ffe0e0;border-color:#d33}
 #reader{line-height:1.8}
 #reader h2{color:#14213d}
-#loadMore{text-align:center;padding:18px;color:#687386}
-footer{text-align:center;padding:20px;color:#687386;font-size:12px}
+.controls{
+ display:flex;
+ gap:10px;
+ margin-top:15px;
+}
+.controls button{flex:1}
+#loadMore{
+ text-align:center;
+ padding:20px;
+ color:#687386;
+}
+footer{
+ text-align:center;
+ padding:20px;
+ color:#687386;
+ font-size:12px;
+}
+#installBtn{
+ background:#d6a84b;
+ color:#14213d;
+ border:0;
+ padding:10px 16px;
+ border-radius:8px;
+ font-weight:bold;
+ margin-top:12px;
+}
 </style>
 </head>
 
@@ -41,52 +143,97 @@ footer{text-align:center;padding:20px;color:#687386;font-size:12px}
 <header>
 <h2>🇮🇳 Fundamental Rights</h2>
 <p>Constitution of India | Part III</p>
+<button id="installBtn" class="hidden">⬇ Install App</button>
 </header>
 
 <nav>
-<button id="articlesTab" class="active" onclick="showPage('articles')">Articles</button>
-<button id="gameTab" onclick="showPage('game')">🎮 Mini Game</button>
+<button id="articlesTab" class="active"
+onclick="showPage('articles')">Articles</button>
+
+<button id="gameTab"
+onclick="showPage('game')">🎮 Mini Game</button>
 </nav>
 
 <div class="container">
 
+<!-- ARTICLES -->
 <section id="articlesPage">
-<input id="search" placeholder="Search Article..." oninput="renderArticles(true)">
+
+<input id="search"
+placeholder="Search Article..."
+oninput="renderArticles(true)">
 
 <div id="articleList"></div>
+
 <div id="loadMore">Scroll down to load more articles</div>
+
 </section>
 
+<!-- READER -->
 <section id="readerPage" class="hidden">
-<button class="action" onclick="showPage('articles')">← Back</button>
+
+<button class="action" onclick="showPage('articles')">
+← Back
+</button>
+
 <div class="card" id="reader"></div>
-<div style="display:flex;gap:10px">
-<button class="action" onclick="changeArticle(-1)">Previous</button>
-<button class="action" onclick="changeArticle(1)">Next</button>
+
+<div class="controls">
+<button class="action" onclick="changeArticle(-1)">
+Previous
+</button>
+
+<button class="action" onclick="changeArticle(1)">
+Next
+</button>
 </div>
+
 </section>
 
+<!-- GAME -->
 <section id="gamePage" class="hidden">
+
 <div class="card">
+
 <h2>🎮 Article Guessing Game</h2>
+
 <p>Choose the correct Article number.</p>
+
 <p>Score: <strong id="score">0</strong></p>
+
 <p>Question: <strong id="questionCount">0</strong></p>
-<div id="question" style="font-size:19px;font-weight:bold;margin:20px 0"></div>
+
+<div id="question"
+style="font-size:19px;font-weight:bold;margin:20px 0">
+</div>
+
 <div id="options"></div>
+
 <p id="feedback"></p>
-<button class="action" id="nextQuestion" onclick="newQuestion()">Next Question →</button>
+
+<button class="action hidden"
+id="nextQuestion"
+onclick="newQuestion()">
+Next Question →
+</button>
+
 </div>
 </section>
 
 </div>
 
-<footer>Fundamental Rights Study App</footer>
+<footer>
+Fundamental Rights Study App
+<br>
+Learn • Practice • Improve
+</footer>
 
-<script src="constitution-data.js"></script>
+<!-- DATA FILE -->
+<script src="./constitution-data.js"></script>
 
 <script>
 const articles = window.FUNDAMENTAL_RIGHTS || [];
+
 let visibleCount = 8;
 let currentIndex = 0;
 let score = 0;
@@ -94,125 +241,310 @@ let questionCount = 0;
 let answerLocked = false;
 let currentCorrect = 0;
 
+/* PAGE NAVIGATION */
+
 function showPage(page){
- document.getElementById("articlesPage").classList.toggle("hidden",page!=="articles");
- document.getElementById("readerPage").classList.add("hidden");
- document.getElementById("gamePage").classList.toggle("hidden",page!=="game");
- document.getElementById("articlesTab").classList.toggle("active",page==="articles");
- document.getElementById("gameTab").classList.toggle("active",page==="game");
+
+ document.getElementById("articlesPage")
+ .classList.toggle("hidden",page!=="articles");
+
+ document.getElementById("readerPage")
+ .classList.add("hidden");
+
+ document.getElementById("gamePage")
+ .classList.toggle("hidden",page!=="game");
+
+ document.getElementById("articlesTab")
+ .classList.toggle("active",page==="articles");
+
+ document.getElementById("gameTab")
+ .classList.toggle("active",page==="game");
+
  if(page==="articles") renderArticles();
- if(page==="game" && !document.getElementById("question").textContent) newQuestion();
+
+ if(page==="game" &&
+ !document.getElementById("question").textContent){
+  newQuestion();
+ }
 }
 
+/* ARTICLE LIST + SEARCH */
+
 function renderArticles(reset=false){
+
  const list=document.getElementById("articleList");
- if(reset){visibleCount=8;list.innerHTML="";}
- const search=document.getElementById("search").value.toLowerCase();
+
+ if(reset){
+  visibleCount=8;
+ }
+
+ const search=document.getElementById("search")
+ .value.toLowerCase();
+
  const filtered=articles.filter(a=>
   String(a.number).toLowerCase().includes(search) ||
   String(a.title||a.heading||"").toLowerCase().includes(search) ||
   String(a.en||"").toLowerCase().includes(search) ||
   String(a.hi||"").toLowerCase().includes(search)
  );
+
  list.innerHTML="";
- filtered.slice(0,visibleCount).forEach((a)=>{
+
+ filtered.slice(0,visibleCount).forEach(a=>{
+
   const originalIndex=articles.indexOf(a);
+
   const btn=document.createElement("button");
+
   btn.className="article-btn";
-  btn.innerHTML="<strong>Article "+a.number+"</strong><br>"+(a.title||a.heading||a.en||"Read Article");
+
+  const heading=a.title||a.heading||a.en||"Read Article";
+
+  btn.innerHTML=
+  "<strong>Article "+a.number+"</strong><br>"+heading;
+
   btn.onclick=()=>openArticle(originalIndex);
+
   list.appendChild(btn);
  });
+
  document.getElementById("loadMore").textContent=
-  visibleCount>=filtered.length?"All articles loaded":"Scroll down to load more articles";
+ visibleCount>=filtered.length
+ ?"All articles loaded"
+ :"Scroll down to load more articles";
 }
 
+/* OPEN ARTICLE */
+
 function openArticle(index){
+
  currentIndex=index;
+
  const a=articles[index];
- document.getElementById("articlesPage").classList.add("hidden");
- document.getElementById("readerPage").classList.remove("hidden");
+
+ document.getElementById("articlesPage")
+ .classList.add("hidden");
+
+ document.getElementById("readerPage")
+ .classList.remove("hidden");
+
  document.getElementById("reader").innerHTML=`
  <div class="small">PART III – FUNDAMENTAL RIGHTS</div>
  <h2>Article ${a.number}</h2>
  <h3>${a.title||a.heading||""}</h3>
  <h4>English</h4>
- <p>${a.en||""}</p>
+ <p>${a.en||"Content not available."}</p>
  <h4>हिन्दी</h4>
- <p>${a.hi||""}</p>`;
+ <p>${a.hi||"सामग्री उपलब्ध नहीं है।"}</p>
+ `;
+
+ window.scrollTo(0,0);
 }
+
+/* PREVIOUS / NEXT */
 
 function changeArticle(step){
+
  const next=currentIndex+step;
- if(next>=0 && next<articles.length) openArticle(next);
+
+ if(next>=0 && next<articles.length){
+  openArticle(next);
+ }
 }
 
+/* INFINITE SCROLL */
+
+let scrollLoading=false;
+
 window.addEventListener("scroll",()=>{
- if(!document.getElementById("articlesPage").classList.contains("hidden") &&
- window.innerHeight+window.scrollY>=document.body.offsetHeight-180){
+
+ if(document.getElementById("articlesPage")
+ .classList.contains("hidden")) return;
+
+ if(scrollLoading) return;
+
+ if(window.innerHeight+window.scrollY>=
+ document.body.offsetHeight-180){
+
   if(visibleCount<articles.length){
+
+   scrollLoading=true;
+
    visibleCount+=5;
+
    renderArticles();
+
+   setTimeout(()=>scrollLoading=false,250);
   }
  }
 });
 
+/* MINI GAME */
+
 function newQuestion(){
+
  if(articles.length<4){
-  document.getElementById("question").textContent="Add at least 4 articles to play.";
+  document.getElementById("question").textContent=
+  "At least 4 articles are needed to play.";
   return;
  }
- answerLocked=false;
- document.getElementById("feedback").textContent="";
- document.getElementById("nextQuestion").style.display="none";
 
- const a=articles[Math.floor(Math.random()*articles.length)];
+ answerLocked=false;
+
+ document.getElementById("feedback").textContent="";
+
+ document.getElementById("nextQuestion")
+ .classList.add("hidden");
+
+ const a=articles[
+ Math.floor(Math.random()*articles.length)
+ ];
+
  currentCorrect=Number(a.number);
+
  document.getElementById("question").textContent=
- "Which Article is related to: "+(a.title||a.heading||a.en||"Fundamental Rights") +"?";
+ "Which Article is related to: "+
+ (a.title||a.heading||a.en||"Fundamental Rights")+"?";
 
  let choices=[currentCorrect];
+
  while(choices.length<4){
-  let n=Number(articles[Math.floor(Math.random()*articles.length)].number);
-  if(!choices.includes(n)) choices.push(n);
+
+  const n=Number(
+  articles[Math.floor(Math.random()*articles.length)].number
+  );
+
+  if(!choices.includes(n)){
+   choices.push(n);
+  }
  }
+
  choices.sort(()=>Math.random()-.5);
 
  const box=document.getElementById("options");
+
  box.innerHTML="";
+
  choices.forEach(n=>{
+
   const b=document.createElement("button");
+
   b.className="option";
+
   b.textContent="Article "+n;
+
   b.onclick=()=>checkAnswer(n,b);
+
   box.appendChild(b);
  });
 }
 
+/* CHECK ANSWER */
+
 function checkAnswer(selected,button){
+
  if(answerLocked)return;
+
  answerLocked=true;
+
  questionCount++;
- document.getElementById("questionCount").textContent=questionCount;
+
+ document.getElementById("questionCount")
+ .textContent=questionCount;
 
  const buttons=document.querySelectorAll(".option");
+
  buttons.forEach(b=>{
+
   b.disabled=true;
-  if(Number(b.textContent.replace("Article ",""))===currentCorrect)
+
+  if(Number(b.textContent.replace("Article ",""))
+  ===currentCorrect){
    b.classList.add("correct");
+  }
  });
+
  if(selected===currentCorrect){
+
   score+=10;
-  document.getElementById("feedback").textContent="✅ Correct! +10 Points";
+
+  document.getElementById("feedback").textContent=
+  "✅ Correct! +10 Points";
+
  }else{
+
   button.classList.add("wrong");
-  document.getElementById("feedback").textContent="❌ Wrong answer. Correct answer: Article "+currentCorrect;
+
+  document.getElementById("feedback").textContent=
+  "❌ Wrong! Correct answer: Article "+currentCorrect;
  }
+
  document.getElementById("score").textContent=score;
- document.getElementById("nextQuestion").style.display="block";
+
+ document.getElementById("nextQuestion")
+ .classList.remove("hidden");
 }
 
-renderArticles();
+/* INITIALIZE */
+
+if(articles.length){
+
+ renderArticles();
+
+}else{
+
+ document.getElementById("articleList").innerHTML=
+ "<div class='card'>Articles not loaded. Check constitution-data.js filename and content.</div>";
+}
+
+/* PWA SERVICE WORKER */
+
+if("serviceWorker" in navigator){
+
+ window.addEventListener("load",()=>{
+
+  navigator.serviceWorker.register("./service-worker.js")
+  .then(()=>console.log("Service Worker registered"))
+  .catch(error=>console.error("Service Worker error:",error));
+
+ });
+}
+
+/* INSTALL BUTTON */
+
+let deferredPrompt;
+
+window.addEventListener("beforeinstallprompt",event=>{
+
+ event.preventDefault();
+
+ deferredPrompt=event;
+
+ const installBtn=document.getElementById("installBtn");
+
+ installBtn.classList.remove("hidden");
+
+ installBtn.onclick=async()=>{
+
+  if(!deferredPrompt)return;
+
+  deferredPrompt.prompt();
+
+  await deferredPrompt.userChoice;
+
+  deferredPrompt=null;
+
+  installBtn.classList.add("hidden");
+ };
+
+});
+
+window.addEventListener("appinstalled",()=>{
+
+ document.getElementById("installBtn")
+ .classList.add("hidden");
+
+});
 </script>
 
 </body>
