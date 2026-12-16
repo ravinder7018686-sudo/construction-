@@ -1,0 +1,19 @@
+{
+  "name": "Fundamental Rights of India",
+  "short_name": "Fundamental Rights",
+  "description": "Indian Constitution Part III - Fundamental Rights in Hindi and English",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f4f8",
+  "theme_color": "#14213d",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
